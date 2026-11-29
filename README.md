@@ -3,6 +3,7 @@
 This repo can run locally with `daemon.js`, and it can also run on GitHub Actions every day.
 
 ## Local
+67
 
 1. Copy `config.example.json` to `config.json`.
 2. Fill in your Discord bot token locally in `config.json`. That file is gitignored, so the token does not get committed.
