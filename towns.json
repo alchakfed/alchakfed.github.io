@@ -1,314 +1,307 @@
 {
-  "scraped_at": "2026-12-18T22:58:53.711Z",
+  "scraped_at": "2026-12-19T22:26:45.010Z",
   "source": "https://map.ccnetmc.com/nationsmap",
   "towns": [
     {
       "town": "Acapulco",
       "nation": "West_Coast_Republic",
-      "bank": 16960.39,
+      "bank": 16862.39,
       "upkeep": 98,
-      "days_rounded": 174
+      "days_rounded": 173
     },
     {
       "town": "Adsland",
       "nation": "Imperial_North",
-      "bank": 18938.33,
+      "bank": 18880.65,
       "upkeep": 57.68,
-      "days_rounded": 329
+      "days_rounded": 328
     },
     {
       "town": "Aeternum",
       "nation": "Quintessence_Syndicate",
-      "bank": 6373.71,
+      "bank": 6082.21,
       "upkeep": 291.49,
-      "days_rounded": 22
+      "days_rounded": 21
     },
     {
       "town": "Aetherion",
       "nation": "Quintessence_Syndicate",
-      "bank": 617324.2,
+      "bank": 617022.41,
       "upkeep": 301.79,
-      "days_rounded": 2046
+      "days_rounded": 2045
     },
     {
       "town": "Aetherion_Defence",
       "nation": "Quintessence_Syndicate",
-      "bank": 8096.51,
+      "bank": 7805.02,
       "upkeep": 291.49,
-      "days_rounded": 28
+      "days_rounded": 27
     },
     {
       "town": "Africanus",
       "nation": "Imperium_Romanum",
-      "bank": 5479.53,
+      "bank": 5278.68,
       "upkeep": 200.85,
-      "days_rounded": 28
+      "days_rounded": 27
     },
     {
       "town": "Agrigent",
       "nation": "Imperial_North",
-      "bank": 5328.45,
+      "bank": 4742.38,
       "upkeep": 586.07,
-      "days_rounded": 10
+      "days_rounded": 9
     },
     {
       "town": "Ahaztua",
       "nation": "Thracian_Dominion",
-      "bank": 2405879.24,
+      "bank": 2405640.78,
       "upkeep": 238.36,
-      "days_rounded": 10094
+      "days_rounded": 10093
     },
     {
       "town": "Al_Khayr",
       "nation": "Imperial_North",
-      "bank": 1567.16,
+      "bank": 1336.44,
       "upkeep": 230.72,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "Al_Maghreb",
       "nation": "Spanish_Empire",
-      "bank": 718.22,
-      "upkeep": 72.8,
-      "days_rounded": 10
+      "bank": 614.22,
+      "upkeep": 104,
+      "days_rounded": 6
     },
     {
       "town": "Alabama",
       "nation": "Gran_Colombia",
-      "bank": 11571.51,
+      "bank": 11278.61,
       "upkeep": 292.9,
-      "days_rounded": 40
+      "days_rounded": 39
     },
     {
       "town": "Alhambra",
       "nation": "Spanish_Empire",
-      "bank": 5760.06,
-      "upkeep": 176.39,
-      "days_rounded": 33
+      "bank": 5508.06,
+      "upkeep": 252,
+      "days_rounded": 22
     },
     {
       "town": "Alhambra_Defence",
       "nation": "Spanish_Empire",
-      "bank": 393.03,
-      "upkeep": 103.6,
-      "days_rounded": 4
+      "bank": 245.03,
+      "upkeep": 148,
+      "days_rounded": 2
     },
     {
       "town": "Allakaket",
       "nation": "West_Coast_Republic",
-      "bank": 48219.55,
+      "bank": 47971.09,
       "upkeep": 248.46,
-      "days_rounded": 195
+      "days_rounded": 194
     },
     {
       "town": "Alpha",
       "nation": "Elite_Penguin_Force",
-      "bank": 4800.76,
+      "bank": 4674.76,
       "upkeep": 125.99,
-      "days_rounded": 39
+      "days_rounded": 38
     },
     {
       "town": "Althergard",
       "nation": "Imperial_North",
-      "bank": 3115.81,
+      "bank": 2789.3,
       "upkeep": 326.51,
-      "days_rounded": 10
+      "days_rounded": 9
     },
     {
       "town": "Anguli_Maris",
       "nation": "Thracian_Dominion",
-      "bank": 3917.39,
+      "bank": 3832.45,
       "upkeep": 84.84,
-      "days_rounded": 47
+      "days_rounded": 46
     },
     {
       "town": "Antalya",
       "nation": "Alchak_Federation",
-      "bank": 79497.87,
+      "bank": 78987.87,
       "upkeep": 510,
-      "days_rounded": 156
+      "days_rounded": 155
     },
     {
       "town": "Anubeh",
       "nation": "Imperia_Telvaria",
-      "bank": 3499.58,
+      "bank": 3518.8,
       "upkeep": 280.78,
       "days_rounded": 13
     },
     {
       "town": "Anubis",
       "nation": "Spanish_Empire",
-      "bank": 817.99,
-      "upkeep": 230.99,
-      "days_rounded": 4
+      "bank": 487.99,
+      "upkeep": 330,
+      "days_rounded": 2
     },
     {
       "town": "Apathy",
       "nation": "Potarian_Seaguards",
-      "bank": 28489.96,
+      "bank": 28284.94,
       "upkeep": 205.03,
-      "days_rounded": 139
+      "days_rounded": 138
     },
     {
       "town": "Arcadia",
       "nation": null,
-      "bank": 774,
+      "bank": 752,
       "upkeep": 22,
-      "days_rounded": 36
+      "days_rounded": 35
     },
     {
       "town": "Ardious_Raj",
       "nation": "Asian_Empire",
-      "bank": 1034938.62,
+      "bank": 1034815.33,
       "upkeep": 123.29,
-      "days_rounded": 8395
+      "days_rounded": 8394
     },
     {
       "town": "Ares",
       "nation": "Imperial_North",
-      "bank": 3427.72,
+      "bank": 3238.2,
       "upkeep": 189.52,
-      "days_rounded": 19
+      "days_rounded": 18
     },
     {
       "town": "Argenton",
       "nation": "Imperium_Romanum",
-      "bank": 2375.79,
+      "bank": 2109.02,
       "upkeep": 266.77,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Arrumberg",
       "nation": "Imperium_Romanum",
-      "bank": 9676.32,
+      "bank": 9336.42,
       "upkeep": 339.9,
-      "days_rounded": 29
+      "days_rounded": 28
     },
     {
       "town": "Ashla",
       "nation": "Alchak_Federation",
-      "bank": 5500.7,
+      "bank": 5277.7,
       "upkeep": 223,
-      "days_rounded": 25
+      "days_rounded": 24
     },
     {
       "town": "Astridia",
       "nation": "Imperium_Romanum",
-      "bank": 51844.47,
+      "bank": 51118.32,
       "upkeep": 726.15,
-      "days_rounded": 72
-    },
-    {
-      "town": "Astrix",
-      "nation": "Eastern_Syndicate",
-      "bank": 2009.74,
-      "upkeep": 104.03,
-      "days_rounded": 20
+      "days_rounded": 71
     },
     {
       "town": "Athena",
       "nation": "Imperial_North",
-      "bank": 120459.87,
+      "bank": 120192.07,
       "upkeep": 267.8,
-      "days_rounded": 450
+      "days_rounded": 449
     },
     {
       "town": "Athenion",
       "nation": "Spanish_Empire",
-      "bank": 54093,
-      "upkeep": 49,
-      "days_rounded": 1104
+      "bank": 54023,
+      "upkeep": 70,
+      "days_rounded": 772
     },
     {
       "town": "Auckland",
       "nation": "Kiwi_Empire",
-      "bank": 2038.54,
+      "bank": 1845.54,
       "upkeep": 193,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "Augustgrad",
       "nation": "Thracian_Dominion",
-      "bank": 8500.63,
+      "bank": 8182.63,
       "upkeep": 318,
-      "days_rounded": 27
+      "days_rounded": 26
     },
     {
       "town": "Augustograd",
       "nation": "Asian_Empire",
-      "bank": 3875.45,
+      "bank": 3597.86,
       "upkeep": 277.58,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "Aurelia",
       "nation": "Spanish_Empire",
-      "bank": 12752.63,
-      "upkeep": 364.7,
-      "days_rounded": 35
+      "bank": 12272.62,
+      "upkeep": 521,
+      "days_rounded": 24
     },
     {
       "town": "Aurora",
       "nation": "Imperial_North",
-      "bank": 4996.36,
+      "bank": 4424.71,
       "upkeep": 571.65,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Auroris",
       "nation": "Elite_Penguin_Force",
-      "bank": 357,
+      "bank": 297,
       "upkeep": 60,
-      "days_rounded": 6
+      "days_rounded": 5
     },
     {
       "town": "Aurum",
       "nation": "Gran_Colombia",
-      "bank": 206304.21,
+      "bank": 205044.21,
       "upkeep": 1260,
-      "days_rounded": 164
+      "days_rounded": 163
     },
     {
       "town": "Aussa",
       "nation": "Kingdom_Of_Ethiopia",
-      "bank": 4435.69,
+      "bank": 4243.69,
       "upkeep": 192,
-      "days_rounded": 24
+      "days_rounded": 23
     },
     {
       "town": "Austria",
       "nation": "Alchak_Federation",
-      "bank": 676.34,
+      "bank": 88.05,
       "upkeep": 589,
-      "days_rounded": 2
+      "days_rounded": 0
     },
     {
       "town": "Avalon",
       "nation": "Void_Empire",
-      "bank": 40408.87,
+      "bank": 39552.39,
       "upkeep": 887,
-      "days_rounded": 46
+      "days_rounded": 45
     },
     {
       "town": "Avonlea",
       "nation": "Gran_Colombia",
-      "bank": 6937.81,
+      "bank": 6527.75,
       "upkeep": 410.06,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Awei",
       "nation": "Imperia_Telvaria",
-      "bank": 293.95,
+      "bank": 12.16,
       "upkeep": 281.79,
-      "days_rounded": 2
+      "days_rounded": 0
     },
     {
       "town": "Azura_Nox",
       "nation": "Gran_Colombia",
-      "bank": 19884.45,
+      "bank": 19626.45,
       "upkeep": 258,
-      "days_rounded": 78
+      "days_rounded": 77
     },
     {
       "town": "Bab_Al_Mandab",
@@ -320,128 +313,135 @@
     {
       "town": "Baja",
       "nation": "West_Coast_Republic",
-      "bank": 6442.87,
-      "upkeep": 636.3,
-      "days_rounded": 11
+      "bank": 6260.77,
+      "upkeep": 646.4,
+      "days_rounded": 10
     },
     {
       "town": "Bali",
       "nation": "Asian_Empire",
-      "bank": 66321.81,
+      "bank": 65783.94,
       "upkeep": 537.86,
-      "days_rounded": 124
+      "days_rounded": 123
     },
     {
       "town": "Bamako",
       "nation": "Thracian_Dominion",
-      "bank": 8346.86,
+      "bank": 8101.33,
       "upkeep": 245.43,
-      "days_rounded": 35
+      "days_rounded": 34
     },
     {
       "town": "Bangkok",
       "nation": "Eastern_Syndicate",
-      "bank": 5274.41,
-      "upkeep": 339.9,
-      "days_rounded": 16
+      "bank": 5036.48,
+      "upkeep": 237.92,
+      "days_rounded": 22
     },
     {
       "town": "Barcelona",
       "nation": "Spanish_Empire",
-      "bank": 1745.88,
-      "upkeep": 660.8,
-      "days_rounded": 3
+      "bank": 801.88,
+      "upkeep": 944,
+      "days_rounded": 1
     },
     {
       "town": "Bastion",
       "nation": "Potarian_Seaguards",
-      "bank": 829.89,
+      "bank": 546.08,
       "upkeep": 283.81,
-      "days_rounded": 3
+      "days_rounded": 2
     },
     {
       "town": "Bastion_Defence",
       "nation": "Asian_Empire",
-      "bank": 904.11,
+      "bank": 723.86,
       "upkeep": 180.25,
-      "days_rounded": 6
+      "days_rounded": 5
     },
     {
       "town": "Beograd",
       "nation": "Alchak_Federation",
-      "bank": 0.14,
+      "bank": 1819.14,
       "upkeep": 181,
-      "days_rounded": 0
+      "days_rounded": 11
     },
     {
       "town": "Berk",
       "nation": "British_Empire",
-      "bank": 11703.88,
+      "bank": 11612.88,
       "upkeep": 91,
-      "days_rounded": 129
+      "days_rounded": 128
     },
     {
       "town": "Berryland",
       "nation": "Imperial_North",
-      "bank": 1626.18,
+      "bank": 1298.64,
       "upkeep": 327.54,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Big_China_Town",
       "nation": "Asian_Empire",
-      "bank": 170.79,
+      "bank": -5.14,
       "upkeep": 175.92,
-      "days_rounded": 1
+      "days_rounded": 0
     },
     {
       "town": "Bigger_China_Defence",
       "nation": "Eastern_Syndicate",
-      "bank": 3281.6,
-      "upkeep": 135.96,
-      "days_rounded": 25
+      "bank": 3186.42,
+      "upkeep": 95.17,
+      "days_rounded": 34
+    },
+    {
+      "town": "Bloodfall",
+      "nation": null,
+      "bank": 3889,
+      "upkeep": 30,
+      "days_rounded": 130
     },
     {
       "town": "Bobland",
       "nation": "Eastern_Syndicate",
-      "bank": 35207.42,
-      "upkeep": 478.95,
-      "days_rounded": 74
+      "bank": 34872.15,
+      "upkeep": 335.26,
+      "days_rounded": 105
     },
     {
       "town": "Bombolo",
       "nation": "Quintessence_Syndicate",
-      "bank": 5101,
+      "bank": 5061,
       "upkeep": 40,
-      "days_rounded": 128
+      "days_rounded": 127
     },
     {
       "town": "Bonebrook",
       "nation": "Void_Empire",
-      "bank": 6141.55,
+      "bank": 5928.55,
       "upkeep": 213,
-      "days_rounded": 29
+      "days_rounded": 28
     },
     {
       "town": "BopBopFlow",
       "nation": "Imperia_Telvaria",
-      "bank": 2344.2,
+      "bank": 2051.31,
       "upkeep": 292.9,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Bordeaux",
       "nation": "Imperium_Romanum",
-      "bank": 117739.98,
+      "bank": 117080.78,
       "upkeep": 659.2,
-      "days_rounded": 179
+      "days_rounded": 178
     },
     {
       "town": "Borneo",
       "nation": "Asian_Empire",
-      "bank": 6610.72,
+      "bank": 6519.16,
       "upkeep": 91.56,
-      "days_rounded": 73
+      "days_rounded": 72
     },
     {
       "town": "Bozeman",
@@ -453,128 +453,128 @@
     {
       "town": "Brotherhood_Of_Steel",
       "nation": "Imperial_North",
-      "bank": 6296.85,
+      "bank": 6002.27,
       "upkeep": 294.58,
-      "days_rounded": 22
+      "days_rounded": 21
     },
     {
       "town": "Brussels",
       "nation": "Imperium_Romanum",
-      "bank": 182981.19,
+      "bank": 182496.06,
       "upkeep": 485.13,
-      "days_rounded": 378
+      "days_rounded": 377
     },
     {
       "town": "Bucuresti",
       "nation": "Kingdom_of_Tahiti",
-      "bank": 7835.18,
+      "bank": 7779.18,
       "upkeep": 56,
-      "days_rounded": 140
+      "days_rounded": 139
     },
     {
       "town": "Cair_Paravel",
       "nation": "Persian_Empire",
-      "bank": 13850.75,
+      "bank": 13816.75,
       "upkeep": 34,
-      "days_rounded": 408
+      "days_rounded": 407
     },
     {
       "town": "Caladan",
       "nation": "Vanaco",
-      "bank": 104.15,
+      "bank": 1564.15,
       "upkeep": 340,
-      "days_rounded": 0
+      "days_rounded": 5
     },
     {
       "town": "California",
       "nation": "West_Coast_Republic",
-      "bank": 10603.16,
+      "bank": 10144.62,
       "upkeep": 458.54,
-      "days_rounded": 24
+      "days_rounded": 23
     },
     {
       "town": "Camellia",
       "nation": "Imperial_North",
-      "bank": 45666.1,
+      "bank": 45120.2,
       "upkeep": 545.9,
-      "days_rounded": 84
+      "days_rounded": 83
     },
     {
       "town": "Camelot",
       "nation": "Imperia_Telvaria",
-      "bank": 3295.7,
+      "bank": 3095.7,
       "upkeep": 200,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Camomille",
       "nation": "Imperial_North",
-      "bank": 2305.29,
+      "bank": 1955.09,
       "upkeep": 350.2,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "Camp_Rose",
       "nation": "Eastern_Syndicate",
-      "bank": 2926.44,
-      "upkeep": 339.9,
-      "days_rounded": 9
+      "bank": 2688.51,
+      "upkeep": 237.92,
+      "days_rounded": 12
     },
     {
       "town": "Canaway",
       "nation": "Asian_Empire",
-      "bank": 7822.78,
+      "bank": 7444.97,
       "upkeep": 377.8,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "Cape_Town",
       "nation": "Potarian_Seaguards",
-      "bank": 825,
+      "bank": 758,
       "upkeep": 67,
-      "days_rounded": 13
+      "days_rounded": 12
     },
     {
       "town": "Cardinance",
       "nation": "Imperial_North",
-      "bank": 6093.31,
+      "bank": 5918.21,
       "upkeep": 175.1,
-      "days_rounded": 35
+      "days_rounded": 34
     },
     {
       "town": "Caribe_Fortaleza",
       "nation": "Gran_Colombia",
-      "bank": 13802.04,
+      "bank": 13506.11,
       "upkeep": 295.93,
-      "days_rounded": 47
+      "days_rounded": 46
     },
     {
       "town": "Carregal_Do_Sal",
       "nation": "Gran_Colombia",
-      "bank": 5781.86,
+      "bank": 5495.86,
       "upkeep": 286,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "Casablanca",
       "nation": "Imperia_Telvaria",
-      "bank": 623.29,
+      "bank": 289.99,
       "upkeep": 333.3,
-      "days_rounded": 2
+      "days_rounded": 1
     },
     {
       "town": "Castellum",
       "nation": "West_Coast_Republic",
-      "bank": 151251.98,
+      "bank": 151081.29,
       "upkeep": 170.69,
-      "days_rounded": 887
+      "days_rounded": 886
     },
     {
       "town": "Castle",
       "nation": "West_Coast_Republic",
-      "bank": 12789.56,
+      "bank": 12497.67,
       "upkeep": 291.89,
-      "days_rounded": 44
+      "days_rounded": 43
     },
     {
       "town": "Catabe_The_Third",
@@ -586,16 +586,16 @@
     {
       "town": "Catsclaw",
       "nation": "West_Coast_Republic",
-      "bank": 358.23,
+      "bank": 295.61,
       "upkeep": 62.62,
-      "days_rounded": 6
+      "days_rounded": 5
     },
     {
       "town": "Catterbury",
       "nation": "Imperium_Romanum",
-      "bank": 5045.26,
+      "bank": 4784.67,
       "upkeep": 260.59,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "Celle",
@@ -607,191 +607,191 @@
     {
       "town": "Cerberus",
       "nation": "Thracian_Dominion",
-      "bank": 12521.43,
+      "bank": 12355.69,
       "upkeep": 165.64,
-      "days_rounded": 76
+      "days_rounded": 75
     },
     {
       "town": "Chad",
       "nation": "Imperium_Romanum",
-      "bank": 743.5,
+      "bank": 574.58,
       "upkeep": 168.92,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Chak_Bashak",
       "nation": "Alchak_Federation",
-      "bank": 13366.84,
+      "bank": 12961.84,
       "upkeep": 405,
-      "days_rounded": 34
+      "days_rounded": 33
     },
     {
       "town": "Chak_Grad",
       "nation": "Alchak_Federation",
-      "bank": 253.4,
+      "bank": 56.4,
       "upkeep": 197,
-      "days_rounded": 2
+      "days_rounded": 0
     },
     {
       "town": "Chakistania",
       "nation": "Alchak_Federation",
-      "bank": 81.5,
+      "bank": 1896.5,
       "upkeep": 185,
-      "days_rounded": 0
+      "days_rounded": 11
     },
     {
       "town": "Chamdo",
       "nation": "Asian_Empire",
-      "bank": 808390.07,
+      "bank": 808071.07,
       "upkeep": 319,
-      "days_rounded": 2535
+      "days_rounded": 2534
     },
     {
       "town": "Char",
       "nation": "Eastern_Syndicate",
-      "bank": 9732.19,
-      "upkeep": 267.8,
-      "days_rounded": 37
+      "bank": 9544.74,
+      "upkeep": 187.46,
+      "days_rounded": 51
     },
     {
       "town": "Charlotte",
       "nation": "Imperial_North",
-      "bank": 2771.93,
+      "bank": 2473.22,
       "upkeep": 298.7,
-      "days_rounded": 10
+      "days_rounded": 9
     },
     {
       "town": "Chennai",
       "nation": "Asian_Empire",
-      "bank": 4943.75,
+      "bank": 4515.48,
       "upkeep": 428.27,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Cherbourg",
       "nation": "Imperium_Romanum",
-      "bank": 6380.9,
+      "bank": 6050.27,
       "upkeep": 330.63,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "Chicago",
       "nation": "Vinovia",
-      "bank": 299580.71,
+      "bank": 299320.71,
       "upkeep": 260,
-      "days_rounded": 1153
+      "days_rounded": 1152
     },
     {
       "town": "Chiggleton",
       "nation": "West_Coast_Republic",
-      "bank": 15568.94,
+      "bank": 15148.67,
       "upkeep": 454.5,
-      "days_rounded": 35
+      "days_rounded": 34
     },
     {
       "town": "Chione",
       "nation": "Elite_Penguin_Force",
-      "bank": 270.08,
+      "bank": 3151.78,
       "upkeep": 118.3,
-      "days_rounded": 3
+      "days_rounded": 27
     },
     {
       "town": "Chongqing",
       "nation": "Asian_Empire",
-      "bank": 2225.8,
+      "bank": 2049.16,
       "upkeep": 176.64,
-      "days_rounded": 13
+      "days_rounded": 12
     },
     {
       "town": "Chukotsk",
       "nation": "West_Coast_Republic",
-      "bank": 2986.82,
+      "bank": 2804.01,
       "upkeep": 182.81,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Ciudad_Estrellada",
       "nation": "Landinian_Federation",
-      "bank": 41509.6,
+      "bank": 41324.6,
       "upkeep": 185,
-      "days_rounded": 225
+      "days_rounded": 224
     },
     {
       "town": "Coast_Of_Aleutia",
       "nation": "West_Coast_Republic",
-      "bank": 1237.03,
+      "bank": 1178.45,
       "upkeep": 58.58,
-      "days_rounded": 22
+      "days_rounded": 21
     },
     {
       "town": "ColoSpgs",
       "nation": "Imperial_North",
-      "bank": 4637.53,
+      "bank": 4393.98,
       "upkeep": 293.55,
-      "days_rounded": 16
+      "days_rounded": 15
     },
     {
       "town": "Colvmbia",
       "nation": "Empire_Of_Columbia",
-      "bank": 2732.91,
+      "bank": 2117.82,
       "upkeep": 615.09,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Congo",
       "nation": "Imperial_North",
-      "bank": 29282.37,
+      "bank": 29193.96,
       "upkeep": 88.58,
-      "days_rounded": 331
+      "days_rounded": 330
     },
     {
       "town": "Copper_Bay",
       "nation": "Vinovia",
-      "bank": 1098.35,
+      "bank": 1064.35,
       "upkeep": 34,
-      "days_rounded": 33
+      "days_rounded": 32
     },
     {
       "town": "Cragshire",
       "nation": "Imperia_Telvaria",
-      "bank": 515195.33,
+      "bank": 514629.73,
       "upkeep": 565.6,
-      "days_rounded": 911
+      "days_rounded": 910
     },
     {
       "town": "Cratopolis",
       "nation": "Eastern_Syndicate",
-      "bank": 25868.55,
-      "upkeep": 426.42,
-      "days_rounded": 61
+      "bank": 25570.05,
+      "upkeep": 298.49,
+      "days_rounded": 86
     },
     {
       "town": "Cuarteles",
       "nation": "Spanish_Empire",
-      "bank": 424.13,
-      "upkeep": 103.6,
-      "days_rounded": 5
+      "bank": 276.13,
+      "upkeep": 148,
+      "days_rounded": 2
     },
     {
       "town": "Cuba",
       "nation": "Gran_Colombia",
-      "bank": 4131.16,
+      "bank": 3737.27,
       "upkeep": 393.9,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "Cultist",
       "nation": "Gran_Colombia",
-      "bank": 1744.92,
+      "bank": 835.92,
       "upkeep": 909,
-      "days_rounded": 2
+      "days_rounded": 1
     },
     {
       "town": "Cultist_Order",
       "nation": "Imperial_North",
-      "bank": 4949.71,
+      "bank": 4804.49,
       "upkeep": 145.23,
-      "days_rounded": 35
+      "days_rounded": 34
     },
     {
       "town": "Cultist_Tower",
@@ -803,268 +803,268 @@
     {
       "town": "Cyberstan",
       "nation": "Vanaco",
-      "bank": 1494.32,
+      "bank": 1204.32,
       "upkeep": 290,
-      "days_rounded": 6
+      "days_rounded": 5
     },
     {
       "town": "Cyprus",
       "nation": "Eastern_Syndicate",
-      "bank": 3341.56,
-      "upkeep": 228.66,
-      "days_rounded": 15
+      "bank": 3181.5,
+      "upkeep": 160.06,
+      "days_rounded": 20
     },
     {
       "town": "Dagestan",
       "nation": "Imperium_Romanum",
-      "bank": 8057.68,
+      "bank": 7920.69,
       "upkeep": 136.99,
-      "days_rounded": 59
+      "days_rounded": 58
     },
     {
       "town": "Dakar",
       "nation": "Quintessence_Syndicate",
-      "bank": 111313.78,
+      "bank": 110499.05,
       "upkeep": 814.73,
-      "days_rounded": 137
+      "days_rounded": 136
     },
     {
       "town": "Dalvik",
       "nation": "British_Empire",
-      "bank": 7429.97,
+      "bank": 6399.97,
       "upkeep": 380,
-      "days_rounded": 20
+      "days_rounded": 17
     },
     {
       "town": "DeathwatchAI",
       "nation": "West_Coast_Republic",
-      "bank": 3366,
+      "bank": 3345,
       "upkeep": 21,
-      "days_rounded": 161
+      "days_rounded": 160
     },
     {
       "town": "Deimos",
       "nation": "Thracian_Dominion",
-      "bank": 3305.82,
+      "bank": 3082.51,
       "upkeep": 223.21,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "DelRey",
       "nation": "Gran_Colombia",
-      "bank": 6405.52,
+      "bank": 6250.99,
       "upkeep": 154.53,
-      "days_rounded": 42
+      "days_rounded": 41
     },
     {
       "town": "Denmark",
       "nation": "Imperium_Romanum",
-      "bank": 25006.16,
+      "bank": 24582.83,
       "upkeep": 423.33,
-      "days_rounded": 60
+      "days_rounded": 59
     },
     {
       "town": "Denpa_Tower",
       "nation": "Kingdom_Of_Ethiopia",
-      "bank": 131165,
+      "bank": 130881,
       "upkeep": 284,
-      "days_rounded": 462
+      "days_rounded": 461
     },
     {
       "town": "Dhaka",
       "nation": "Eastern_Syndicate",
-      "bank": 1282.66,
-      "upkeep": 393.46,
-      "days_rounded": 4
+      "bank": 2507.24,
+      "upkeep": 275.42,
+      "days_rounded": 10
     },
     {
       "town": "Dio",
       "nation": "Imperium_Romanum",
-      "bank": 8768.15,
+      "bank": 8647.64,
       "upkeep": 120.51,
-      "days_rounded": 73
+      "days_rounded": 72
     },
     {
       "town": "Dio_Fort",
       "nation": "Quintessence_Syndicate",
-      "bank": 4233.5,
+      "bank": 4024.41,
       "upkeep": 209.09,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "Dionysus",
       "nation": "Imperial_North",
-      "bank": 5219.75,
+      "bank": 5030.23,
       "upkeep": 189.52,
-      "days_rounded": 28
+      "days_rounded": 27
     },
     {
       "town": "Doharestan_City",
       "nation": "Asian_Empire",
-      "bank": 1145.62,
+      "bank": 971.61,
       "upkeep": 192.5,
       "days_rounded": 6
     },
     {
       "town": "DokiDoki_SiegeBase",
       "nation": "West_Coast_Republic",
-      "bank": 8844.87,
+      "bank": 8757,
       "upkeep": 87.87,
-      "days_rounded": 101
+      "days_rounded": 100
     },
     {
       "town": "Dongguan",
       "nation": "Eastern_Syndicate",
-      "bank": 23425.4,
-      "upkeep": 235.87,
-      "days_rounded": 100
+      "bank": 23260.29,
+      "upkeep": 165.1,
+      "days_rounded": 141
     },
     {
       "town": "DoomHold",
       "nation": "Void_Empire",
-      "bank": 3799,
+      "bank": 3579,
       "upkeep": 220,
-      "days_rounded": 18
+      "days_rounded": 17
     },
     {
       "town": "Douglas_Town",
       "nation": "Void_Empire",
-      "bank": 1202,
+      "bank": 1113,
       "upkeep": 89,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "Dragor",
       "nation": "British_Empire",
-      "bank": 2344.74,
+      "bank": 1574.74,
       "upkeep": 770,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Dragor_Castle",
       "nation": "British_Empire",
-      "bank": 7139.32,
+      "bank": 6936.32,
       "upkeep": 203,
-      "days_rounded": 36
+      "days_rounded": 35
     },
     {
       "town": "Drakenfarm",
       "nation": "Vanaco",
-      "bank": 868.87,
+      "bank": 513.87,
       "upkeep": 355,
-      "days_rounded": 3
+      "days_rounded": 2
     },
     {
       "town": "Dreadfall",
       "nation": "Void_Empire",
-      "bank": 3243,
+      "bank": 2953,
       "upkeep": 290,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Dripstone_Heaven",
       "nation": "Thracian_Dominion",
-      "bank": 16413.66,
+      "bank": 16080.26,
       "upkeep": 333.3,
-      "days_rounded": 50
+      "days_rounded": 49
     },
     {
       "town": "Dunlace_Castle",
       "nation": "British_Empire",
-      "bank": 5767.02,
+      "bank": 5491.02,
       "upkeep": 276,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "East_Cdc",
       "nation": "Gran_Colombia",
-      "bank": 306582.1,
+      "bank": 305888.23,
       "upkeep": 693.87,
-      "days_rounded": 442
+      "days_rounded": 441
     },
     {
       "town": "East_Ordelle",
       "nation": "Asian_Empire",
-      "bank": 490.79,
+      "bank": 281.7,
       "upkeep": 209.09,
-      "days_rounded": 3
+      "days_rounded": 2
     },
     {
       "town": "Eden",
       "nation": "Void_Empire",
-      "bank": 52728.49,
+      "bank": 52004.49,
       "upkeep": 809,
-      "days_rounded": 66
+      "days_rounded": 65
     },
     {
       "town": "El_Dakhla",
       "nation": "Thracian_Dominion",
-      "bank": 3021.69,
+      "bank": 2300.45,
       "upkeep": 721.14,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "El_Scorcho",
       "nation": "Thracian_Dominion",
-      "bank": 13756.77,
+      "bank": 13630.42,
       "upkeep": 126.25,
-      "days_rounded": 109
+      "days_rounded": 108
     },
     {
       "town": "Elandor",
       "nation": "Asian_Empire",
-      "bank": 37225.15,
+      "bank": 37056.43,
       "upkeep": 168.71,
-      "days_rounded": 221
+      "days_rounded": 220
     },
     {
       "town": "Eldham",
       "nation": "Eastern_Syndicate",
-      "bank": 17156.87,
-      "upkeep": 276.04,
-      "days_rounded": 63
+      "bank": 16963.64,
+      "upkeep": 193.22,
+      "days_rounded": 88
     },
     {
       "town": "Elektrozadovsk",
       "nation": "Asian_Empire",
-      "bank": 4107.24,
+      "bank": 3956.55,
       "upkeep": 150.68,
-      "days_rounded": 28
+      "days_rounded": 27
     },
     {
       "town": "Elephantia",
       "nation": "Gran_Colombia",
-      "bank": 19708.85,
+      "bank": 19622.45,
       "upkeep": 95,
-      "days_rounded": 208
+      "days_rounded": 207
     },
     {
       "town": "Eliksni_Outpost",
       "nation": "Imperial_Federation",
-      "bank": 588.3,
+      "bank": 557.99,
       "upkeep": 30.3,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "Elysium",
       "nation": "Eastern_Syndicate",
-      "bank": 5723.05,
-      "upkeep": 803.4,
-      "days_rounded": 8
+      "bank": 5195.85,
+      "upkeep": 562.38,
+      "days_rounded": 10
     },
     {
       "town": "Enclave_City",
       "nation": "Enclave",
-      "bank": 1440.78,
+      "bank": 997.78,
       "upkeep": 443,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Europa",
       "nation": "Imperial_North",
-      "bank": 1409.06,
+      "bank": 1069.16,
       "upkeep": 339.9,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Faroes_Castle",
@@ -1076,156 +1076,163 @@
     {
       "town": "Fenrir_Port",
       "nation": "Asian_Empire",
-      "bank": 35897.36,
+      "bank": 35760.38,
       "upkeep": 136.99,
-      "days_rounded": 263
+      "days_rounded": 262
     },
     {
       "town": "Ferrumslav",
       "nation": "Imperium_Romanum",
-      "bank": 6138.44,
+      "bank": 5592.54,
       "upkeep": 545.9,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Filóti",
       "nation": "Imperia_Telvaria",
-      "bank": 1740.55,
+      "bank": 1708.23,
       "upkeep": 32.32,
-      "days_rounded": 54
+      "days_rounded": 53
     },
     {
       "town": "First_Order",
       "nation": "Asian_Empire",
-      "bank": 532851.09,
+      "bank": 532610.28,
       "upkeep": 240.81,
-      "days_rounded": 2213
+      "days_rounded": 2212
+    },
+    {
+      "town": "Fishtism",
+      "nation": "Enclave",
+      "bank": 3035,
+      "upkeep": 290,
+      "days_rounded": 11
     },
     {
       "town": "Fleur_De_Lys",
       "nation": "Imperial_North",
-      "bank": 2389.94,
+      "bank": 1855.37,
       "upkeep": 534.57,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Flowersvillage",
       "nation": "Thracian_Dominion",
-      "bank": 2125.17,
+      "bank": 1685.72,
       "upkeep": 439.35,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Folkville",
       "nation": "Void_Empire",
-      "bank": 3719,
+      "bank": 3683,
       "upkeep": 36,
-      "days_rounded": 104
+      "days_rounded": 103
     },
     {
       "town": "Fort_Avid",
       "nation": "Kingdom_Of_Ethiopia",
-      "bank": 6069.09,
+      "bank": 5840.09,
       "upkeep": 229,
-      "days_rounded": 27
+      "days_rounded": 26
     },
     {
       "town": "Fort_Borneo",
       "nation": "Asian_Empire",
-      "bank": 100713.68,
+      "bank": 100617.78,
       "upkeep": 95.89,
-      "days_rounded": 1051
+      "days_rounded": 1050
     },
     {
       "town": "Fort_FTCE",
       "nation": "Vinovia",
-      "bank": 48098.1,
+      "bank": 47926.1,
       "upkeep": 172,
-      "days_rounded": 280
+      "days_rounded": 279
     },
     {
       "town": "Fort_Mirage",
       "nation": "Imperium_Romanum",
-      "bank": 961.76,
+      "bank": 870.09,
       "upkeep": 91.67,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "Fort_Nadym",
       "nation": "Severia",
-      "bank": 4904.36,
+      "bank": 4571.36,
       "upkeep": 333,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "Fort_Petrograd",
       "nation": "Republic_Of_Sakha",
-      "bank": 632.95,
+      "bank": 594.95,
       "upkeep": 38,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Fort_Sami",
       "nation": "Republic_Of_Sakha",
-      "bank": 11268.23,
+      "bank": 11151.23,
       "upkeep": 117,
-      "days_rounded": 97
+      "days_rounded": 96
     },
     {
       "town": "Fort_Vonatkerék",
       "nation": "Quintessence_Syndicate",
-      "bank": 4519.11,
+      "bank": 4350.19,
       "upkeep": 168.92,
-      "days_rounded": 27
+      "days_rounded": 26
     },
     {
       "town": "Frontenac",
       "nation": "Imperial_North",
-      "bank": 1664.87,
+      "bank": 1467.12,
       "upkeep": 197.76,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Frostbane",
       "nation": "Polaris",
-      "bank": 3720.4,
+      "bank": 3636.4,
       "upkeep": 84,
-      "days_rounded": 45
+      "days_rounded": 44
     },
     {
       "town": "Gaia",
       "nation": "Gran_Colombia",
-      "bank": 6774.48,
+      "bank": 6599.75,
       "upkeep": 174.73,
-      "days_rounded": 39
+      "days_rounded": 38
     },
     {
       "town": "Galactic_Fijian_Empire",
       "nation": "Kingdom_of_Tahiti",
-      "bank": 17148.42,
+      "bank": 16863.42,
       "upkeep": 285,
-      "days_rounded": 61
+      "days_rounded": 60
     },
     {
       "town": "Galanton_Ash",
       "nation": "British_Empire",
-      "bank": 778,
+      "bank": 618,
       "upkeep": 160,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Geiranger",
       "nation": "Imperium_Romanum",
-      "bank": 10658.01,
+      "bank": 10307.82,
       "upkeep": 350.2,
-      "days_rounded": 31
+      "days_rounded": 30
     },
     {
       "town": "Gftandgzund",
       "nation": "Kingdom_of_Jazeera",
-      "bank": 259.46,
+      "bank": 220.46,
       "upkeep": 39,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "Gibraltar",
@@ -1237,569 +1244,576 @@
     {
       "town": "Glacies",
       "nation": "Elite_Penguin_Force",
-      "bank": 4322.7,
+      "bank": 4156.8,
       "upkeep": 165.89,
-      "days_rounded": 27
+      "days_rounded": 26
     },
     {
       "town": "Gleesh_Place",
       "nation": "Kingdom_of_Jazeera",
-      "bank": 470033.42,
+      "bank": 469961.42,
       "upkeep": 72,
-      "days_rounded": 6529
+      "days_rounded": 6528
     },
     {
       "town": "Gloria",
       "nation": "the Telurian Federation! Looking for new members to help and teach! The Best Public Farms in all of CCnet, join and get your free diamond kit",
-      "bank": 96107.91,
+      "bank": 95216.91,
       "upkeep": 891,
-      "days_rounded": 108
+      "days_rounded": 107
     },
     {
       "town": "GoldyTown",
       "nation": "Imperial_North",
-      "bank": 3007.36,
+      "bank": 2928.05,
       "upkeep": 79.31,
-      "days_rounded": 38
+      "days_rounded": 37
     },
     {
       "town": "Gondor",
       "nation": "Imperial_North",
-      "bank": 1794.7,
+      "bank": 1748.36,
       "upkeep": 46.35,
-      "days_rounded": 39
+      "days_rounded": 38
     },
     {
       "town": "Grande_Palestine",
       "nation": "Asian_Empire",
-      "bank": 248.71,
+      "bank": 71.34,
       "upkeep": 177.36,
-      "days_rounded": 2
+      "days_rounded": 0
     },
     {
       "town": "Great_Tel_Aviv",
-      "nation": "Landinian_Federation",
-      "bank": 645.8,
-      "upkeep": 290,
+      "nation": null,
+      "bank": 45.8,
+      "upkeep": 20,
       "days_rounded": 3
     },
     {
       "town": "Greenland",
       "nation": "British_Empire",
-      "bank": 105214.06,
+      "bank": 105091.06,
       "upkeep": 123,
-      "days_rounded": 856
+      "days_rounded": 855
     },
     {
       "town": "Hachinohe",
       "nation": "Asian_Empire",
-      "bank": 31859.33,
+      "bank": 31380.59,
       "upkeep": 478.74,
-      "days_rounded": 67
+      "days_rounded": 66
     },
     {
       "town": "Hadd",
       "nation": "Imperium_Romanum",
-      "bank": 625.08,
+      "bank": 457.19,
       "upkeep": 167.89,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Hades",
       "nation": "Thracian_Dominion",
-      "bank": 12043.59,
+      "bank": 11765.84,
       "upkeep": 277.75,
-      "days_rounded": 44
+      "days_rounded": 43
     },
     {
       "town": "Halcyonistan",
       "nation": "Imperium_Romanum",
-      "bank": 3246.72,
+      "bank": 2783.22,
       "upkeep": 463.5,
-      "days_rounded": 8
+      "days_rounded": 7
     },
     {
       "town": "Halifax",
       "nation": "Imperial_North",
-      "bank": 53227.56,
+      "bank": 51467.87,
       "upkeep": 1774.69,
       "days_rounded": 30
     },
     {
       "town": "Hazelton",
       "nation": "West_Coast_Republic",
-      "bank": 3708.57,
+      "bank": 3412.64,
       "upkeep": 295.93,
-      "days_rounded": 13
+      "days_rounded": 12
     },
     {
       "town": "Holy_Capital",
       "nation": "Imperia_Telvaria",
-      "bank": 106505.21,
+      "bank": 105294.82,
       "upkeep": 1333.2,
-      "days_rounded": 80
+      "days_rounded": 79
     },
     {
       "town": "Holy_Factory",
       "nation": "Imperia_Telvaria",
-      "bank": 11440.85,
+      "bank": 11449.97,
       "upkeep": 290.88,
       "days_rounded": 40
     },
     {
       "town": "Holy_Mirage",
       "nation": "Imperium_Romanum",
-      "bank": 105634.53,
+      "bank": 105257.55,
       "upkeep": 376.98,
-      "days_rounded": 281
+      "days_rounded": 280
     },
     {
       "town": "Holy_Terra",
       "nation": "Thracian_Dominion",
-      "bank": 1285.81,
+      "bank": 1027.15,
       "upkeep": 258.56,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Horizon",
       "nation": "Polaris",
-      "bank": 63399.96,
+      "bank": 63105.96,
       "upkeep": 294,
-      "days_rounded": 216
+      "days_rounded": 215
     },
     {
       "town": "Houston",
       "nation": "Imperial_North",
-      "bank": 429.71,
+      "bank": 132.04,
       "upkeep": 297.67,
-      "days_rounded": 2
+      "days_rounded": 0
     },
     {
       "town": "Hyperborea",
       "nation": "Imperium_Romanum",
-      "bank": 5394.06,
+      "bank": 5023.26,
       "upkeep": 370.8,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "IgnisGlacies",
       "nation": "Elite_Penguin_Force",
-      "bank": 23475.5,
+      "bank": 23406.89,
       "upkeep": 68.6,
-      "days_rounded": 343
+      "days_rounded": 342
     },
     {
       "town": "Imperia",
       "nation": "Imperial_North",
-      "bank": 2617.02,
+      "bank": 2377.03,
       "upkeep": 239.99,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "Imperial_Bamboo",
       "nation": "Asian_Empire",
-      "bank": 4160.14,
+      "bank": 3956.1,
       "upkeep": 204.04,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "Imperius",
       "nation": "Imperial_North",
-      "bank": 10507.49,
+      "bank": 10337.54,
       "upkeep": 169.95,
-      "days_rounded": 62
+      "days_rounded": 61
     },
     {
       "town": "Irkutsk",
       "nation": "Asian_Empire",
-      "bank": 3401.79,
+      "bank": 3185.49,
       "upkeep": 216.3,
-      "days_rounded": 16
+      "days_rounded": 15
     },
     {
       "town": "Ironforge",
       "nation": "Elite_Penguin_Force",
-      "bank": 752.31,
+      "bank": 706.81,
       "upkeep": 45.5,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Ivanburg",
       "nation": "Imperial_North",
-      "bank": 1186.89,
+      "bank": 1155.99,
       "upkeep": 30.9,
-      "days_rounded": 39
+      "days_rounded": 38
     },
     {
       "town": "Iwami",
       "nation": "Asian_Empire",
-      "bank": 5619.18,
+      "bank": 5194.51,
       "upkeep": 424.66,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "Jamaica",
       "nation": "Gran_Colombia",
-      "bank": 7632.88,
+      "bank": 7458.15,
       "upkeep": 174.73,
-      "days_rounded": 44
+      "days_rounded": 43
     },
     {
       "town": "Jazeera",
       "nation": "Kingdom_of_Jazeera",
-      "bank": 32023.4,
+      "bank": 31443.44,
       "upkeep": 580,
-      "days_rounded": 56
+      "days_rounded": 55
     },
     {
       "town": "Jeju_Do",
       "nation": "Asian_Empire",
-      "bank": 750.44,
+      "bank": 611.28,
       "upkeep": 139.15,
-      "days_rounded": 6
+      "days_rounded": 5
     },
     {
       "town": "JosefVaros",
       "nation": "Imperium_Romanum",
-      "bank": 2606.01,
+      "bank": 2542.15,
       "upkeep": 63.86,
-      "days_rounded": 41
+      "days_rounded": 40
     },
     {
       "town": "Justice",
       "nation": "West_Coast_Republic",
-      "bank": 5775.34,
+      "bank": 5655.15,
       "upkeep": 120.19,
-      "days_rounded": 49
+      "days_rounded": 48
     },
     {
       "town": "Kalte_Berge",
       "nation": "Republic_Of_Sakha",
-      "bank": 974.08,
+      "bank": 713.08,
       "upkeep": 261,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Kamchatka",
       "nation": "Asian_Empire",
-      "bank": 4062.1,
+      "bank": 3962.1,
       "upkeep": 100,
-      "days_rounded": 41
+      "days_rounded": 40
     },
     {
       "town": "Kamino",
       "nation": "Imperia_Victoria",
-      "bank": 10983.49,
+      "bank": 10897.49,
       "upkeep": 86,
-      "days_rounded": 128
+      "days_rounded": 127
     },
     {
       "town": "Karachi",
       "nation": null,
-      "bank": -24,
+      "bank": -46,
       "upkeep": 22,
-      "days_rounded": -1
+      "days_rounded": -2
     },
     {
       "town": "Karakorum",
-      "nation": "Asian_Empire",
-      "bank": -71.76,
-      "upkeep": 16.58,
+      "nation": null,
+      "bank": -80,
+      "upkeep": 20,
       "days_rounded": -4
     },
     {
       "town": "Karma",
       "nation": "Thracian_Dominion",
-      "bank": 4730.67,
+      "bank": 4492.21,
       "upkeep": 238.36,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "Kars",
       "nation": "Asian_Empire",
-      "bank": 17224.99,
+      "bank": 16443.43,
       "upkeep": 781.56,
-      "days_rounded": 23
+      "days_rounded": 22
     },
     {
       "town": "Kars_Lumini",
       "nation": "Imperia_Telvaria",
-      "bank": 1211.34,
+      "bank": 1033.58,
       "upkeep": 177.76,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "Kasperskian_Defence",
       "nation": "Republic_Of_Sakha",
-      "bank": 11685.11,
+      "bank": 11452.11,
       "upkeep": 233,
-      "days_rounded": 51
+      "days_rounded": 50
     },
     {
       "town": "Kazachye",
       "nation": "Asian_Empire",
-      "bank": 1030.61,
+      "bank": 855.41,
       "upkeep": 175.2,
-      "days_rounded": 6
+      "days_rounded": 5
     },
     {
       "town": "Kekik",
       "nation": "Northern_Republic",
-      "bank": 9798.19,
+      "bank": 9664.19,
       "upkeep": 134,
-      "days_rounded": 74
+      "days_rounded": 73
     },
     {
       "town": "Kelafo",
       "nation": "Kingdom_Of_Ethiopia",
-      "bank": 4645.61,
+      "bank": 4411.61,
       "upkeep": 234,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "King_Nor_Palace",
       "nation": "Gran_Colombia",
-      "bank": 7912.23,
+      "bank": 7663.77,
       "upkeep": 248.46,
-      "days_rounded": 32
+      "days_rounded": 31
     },
     {
       "town": "Kiralia",
       "nation": "Imperium_Romanum",
-      "bank": 1068.33,
+      "bank": 874.69,
       "upkeep": 193.64,
-      "days_rounded": 6
+      "days_rounded": 5
     },
     {
       "town": "Kita_No_Ryu",
       "nation": "Asian_Empire",
-      "bank": 18507.61,
+      "bank": 18415.32,
       "upkeep": 92.28,
-      "days_rounded": 201
+      "days_rounded": 200
     },
     {
       "town": "KittyCatCorner",
       "nation": "Imperia_Testudia",
-      "bank": 1321.45,
+      "bank": 991.45,
       "upkeep": 330,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Kiyomi_Vanguard",
       "nation": "Asian_Empire",
-      "bank": 785.89,
+      "bank": 589.06,
       "upkeep": 196.83,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Koalitionsmarinehafen",
       "nation": "Thracian_Dominion",
-      "bank": 18002.84,
+      "bank": 17534.1,
       "upkeep": 468.64,
-      "days_rounded": 39
+      "days_rounded": 38
     },
     {
       "town": "Konigsberg",
       "nation": "Imperium_Romanum",
-      "bank": 768561.07,
+      "bank": 767420.61,
       "upkeep": 1320.46,
-      "days_rounded": 583
+      "days_rounded": 582
     },
     {
       "town": "Korhal",
       "nation": "Thracian_Dominion",
-      "bank": 192952.04,
+      "bank": 192771.15,
       "upkeep": 180.79,
-      "days_rounded": 1068
+      "days_rounded": 1067
     },
     {
       "town": "Korhal_Dio",
       "nation": "Imperium_Romanum",
-      "bank": 4077.67,
+      "bank": 3905.66,
       "upkeep": 172.01,
-      "days_rounded": 24
+      "days_rounded": 23
     },
     {
       "town": "Kuching",
       "nation": "Asian_Empire",
-      "bank": 7966.58,
+      "bank": 7787.78,
       "upkeep": 178.8,
-      "days_rounded": 45
+      "days_rounded": 44
     },
     {
       "town": "Kushiro",
       "nation": "Asian_Empire",
-      "bank": 4846.45,
+      "bank": 4570.31,
       "upkeep": 276.14,
-      "days_rounded": 18
+      "days_rounded": 17
     },
     {
       "town": "Kyodograd",
       "nation": "Asian_Empire",
-      "bank": 3991.9,
+      "bank": 3772,
       "upkeep": 219.9,
-      "days_rounded": 19
+      "days_rounded": 18
     },
     {
       "town": "Kyokutensai",
       "nation": "Northern_Republic",
-      "bank": 202991.78,
+      "bank": 202843.78,
       "upkeep": 148,
-      "days_rounded": 1372
+      "days_rounded": 1371
     },
     {
       "town": "Kyokutensai_Dio",
       "nation": "Northern_Republic",
-      "bank": 1963.91,
+      "bank": 1805.91,
       "upkeep": 158,
-      "days_rounded": 13
+      "days_rounded": 12
     },
     {
       "town": "L.B._Aerodrome",
       "nation": "West_Coast_Republic",
-      "bank": 9044.16,
+      "bank": 8875.16,
       "upkeep": 169,
-      "days_rounded": 54
+      "days_rounded": 53
     },
     {
       "town": "Lagos",
       "nation": "Imperia_Telvaria",
-      "bank": 109890.65,
+      "bank": 109958.78,
       "upkeep": 491.87,
       "days_rounded": 224
     },
     {
       "town": "Lartace",
       "nation": "Alchak_Federation",
-      "bank": 201481.77,
+      "bank": 201128.77,
       "upkeep": 353,
-      "days_rounded": 571
+      "days_rounded": 570
     },
     {
       "town": "Las_Boomsville",
       "nation": "West_Coast_Republic",
-      "bank": 14551.46,
+      "bank": 14208.06,
       "upkeep": 343.4,
-      "days_rounded": 43
+      "days_rounded": 42
     },
     {
       "town": "Lawless",
       "nation": "Imperial_North",
-      "bank": 215.58,
+      "bank": 25124.41,
       "upkeep": 658.17,
-      "days_rounded": 0
+      "days_rounded": 39
     },
     {
       "town": "Legio",
       "nation": "Asian_Empire",
-      "bank": 3860.3,
+      "bank": 3612.28,
       "upkeep": 248.02,
-      "days_rounded": 16
+      "days_rounded": 15
     },
     {
       "town": "Lemoyne_City",
       "nation": "Potarian_Seaguards",
-      "bank": 29254.85,
+      "bank": 29027.6,
       "upkeep": 227.25,
-      "days_rounded": 129
+      "days_rounded": 128
     },
     {
       "town": "Leningrad",
       "nation": "Asian_Empire",
-      "bank": 18860.26,
+      "bank": 18488.22,
       "upkeep": 372.03,
-      "days_rounded": 51
+      "days_rounded": 50
     },
     {
       "town": "Lhasa",
       "nation": "Eastern_Syndicate",
-      "bank": 19298.36,
-      "upkeep": 168.92,
-      "days_rounded": 115
+      "bank": 19180.12,
+      "upkeep": 118.24,
+      "days_rounded": 163
     },
     {
       "town": "Liberia",
       "nation": "Quintessence_Syndicate",
-      "bank": 10557.32,
+      "bank": 9616.93,
       "upkeep": 940.39,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Liberta",
       "nation": "West_Coast_Republic",
-      "bank": 2877.91,
+      "bank": 2805.19,
       "upkeep": 72.72,
-      "days_rounded": 40
+      "days_rounded": 39
+    },
+    {
+      "town": "Liburta",
+      "nation": null,
+      "bank": 0.46,
+      "upkeep": 20,
+      "days_rounded": 0
     },
     {
       "town": "Likasi",
       "nation": "Imperia_Telvaria",
-      "bank": 1471.7,
+      "bank": 1442.41,
       "upkeep": 29.29,
-      "days_rounded": 51
+      "days_rounded": 50
     },
     {
       "town": "Lil_Somalia",
       "nation": null,
-      "bank": 49449,
+      "bank": 57401,
       "upkeep": 48,
-      "days_rounded": 1031
+      "days_rounded": 1196
     },
     {
       "town": "Lions_Den",
       "nation": "Imperial_North",
-      "bank": 6319.74,
+      "bank": 6192.02,
       "upkeep": 127.72,
-      "days_rounded": 50
+      "days_rounded": 49
     },
     {
       "town": "Little_China_Defence",
       "nation": "Eastern_Syndicate",
-      "bank": 7462.76,
-      "upkeep": 155.53,
-      "days_rounded": 48
+      "bank": 7353.89,
+      "upkeep": 108.87,
+      "days_rounded": 68
     },
     {
       "town": "Little_China_Town",
       "nation": "Eastern_Syndicate",
-      "bank": 999034.87,
-      "upkeep": 271.92,
-      "days_rounded": 3675
+      "bank": 998844.52,
+      "upkeep": 190.34,
+      "days_rounded": 5248
     },
     {
       "town": "Liverpool",
       "nation": "British_Empire",
-      "bank": 273.37,
+      "bank": 887.37,
       "upkeep": 386,
-      "days_rounded": 1
+      "days_rounded": 3
     },
     {
       "town": "Livland_Dio",
       "nation": "Imperium_Romanum",
-      "bank": 6487.25,
+      "bank": 6229.75,
       "upkeep": 257.5,
-      "days_rounded": 26
+      "days_rounded": 25
     },
     {
       "town": "Llamaland",
       "nation": "Imperial_North",
-      "bank": 5477.18,
+      "bank": 5422.59,
       "upkeep": 54.59,
-      "days_rounded": 101
+      "days_rounded": 100
     },
     {
       "town": "Los_Angeles",
       "nation": "West_Coast_Republic",
-      "bank": 990.78,
+      "bank": 768.57,
       "upkeep": 222.2,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Lueen",
       "nation": null,
-      "bank": -1,
+      "bank": -31,
       "upkeep": 30,
-      "days_rounded": 0
+      "days_rounded": -1
     },
     {
       "town": "Luminoir",
@@ -1811,93 +1825,93 @@
     {
       "town": "Luminus",
       "nation": "Oceanic_Empire",
-      "bank": 3286.57,
+      "bank": 3005.57,
       "upkeep": 281,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Lycia",
       "nation": "West_Coast_Republic",
-      "bank": 350079.99,
+      "bank": 349612.36,
       "upkeep": 467.63,
-      "days_rounded": 749
+      "days_rounded": 748
     },
     {
       "town": "Mainart",
       "nation": "British_Empire",
-      "bank": 5987.36,
+      "bank": 5685.36,
       "upkeep": 302,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "Maine",
       "nation": "Imperial_North",
-      "bank": 662.54,
+      "bank": 592.5,
       "upkeep": 70.04,
-      "days_rounded": 10
+      "days_rounded": 9
     },
     {
       "town": "Malatya",
       "nation": "Asian_Empire",
-      "bank": 945.24,
+      "bank": 660.44,
       "upkeep": 284.79,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Malvinas_Este",
       "nation": "Landinian_Federation",
-      "bank": 76345.09,
+      "bank": 76010.09,
       "upkeep": 335,
-      "days_rounded": 228
+      "days_rounded": 227
     },
     {
       "town": "Mangrove_Hills",
       "nation": "Potarian_Seaguards",
-      "bank": 1007.18,
+      "bank": 949.61,
       "upkeep": 57.57,
-      "days_rounded": 18
+      "days_rounded": 17
     },
     {
       "town": "Mars",
       "nation": "Thracian_Dominion",
-      "bank": 2089.93,
+      "bank": 1856.52,
       "upkeep": 233.31,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Mater_Corde_Atomico",
       "nation": "Imperial_North",
-      "bank": 5013.64,
+      "bank": 4674.77,
       "upkeep": 338.87,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "Mawastan",
       "nation": "Imperia_Telvaria",
-      "bank": 352.89,
+      "bank": 82.21,
       "upkeep": 270.68,
-      "days_rounded": 2
+      "days_rounded": 0
     },
     {
       "town": "Meowngolia",
       "nation": "Imperium_Romanum",
-      "bank": 1548541.11,
+      "bank": 1547901.48,
       "upkeep": 639.63,
-      "days_rounded": 2421
+      "days_rounded": 2420
     },
     {
       "town": "Mercer",
       "nation": "Eastern_Syndicate",
-      "bank": 4457.03,
-      "upkeep": 200.85,
-      "days_rounded": 23
+      "bank": 4316.43,
+      "upkeep": 140.59,
+      "days_rounded": 31
     },
     {
       "town": "Merton",
       "nation": "Imperial_North",
-      "bank": 2819.28,
+      "bank": 2504.1,
       "upkeep": 315.18,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Miami",
@@ -1909,373 +1923,373 @@
     {
       "town": "Michigan",
       "nation": "Imperial_North",
-      "bank": 2039.72,
+      "bank": 1572.1,
       "upkeep": 467.62,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Minaminohoshi",
       "nation": "Asian_Empire",
-      "bank": 2488.73,
+      "bank": 2224.84,
       "upkeep": 263.88,
-      "days_rounded": 10
+      "days_rounded": 9
     },
     {
       "town": "Minaminonishi",
       "nation": "Asian_Empire",
-      "bank": 2599.78,
+      "bank": 2348.15,
       "upkeep": 251.62,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "Mompracem",
       "nation": "Asian_Empire",
-      "bank": 5223.49,
+      "bank": 5060.54,
       "upkeep": 162.94,
-      "days_rounded": 33
+      "days_rounded": 32
     },
     {
       "town": "Moneyvale",
       "nation": "Gran_Colombia",
-      "bank": 29048.1,
+      "bank": 28668.1,
       "upkeep": 380,
-      "days_rounded": 77
+      "days_rounded": 76
     },
     {
       "town": "Moroni",
       "nation": "Imperia_Telvaria",
-      "bank": 1099.93,
+      "bank": 941.36,
       "upkeep": 158.57,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "Murcia",
       "nation": "Spanish_Empire",
-      "bank": 1251.89,
-      "upkeep": 237.99,
-      "days_rounded": 6
+      "bank": 911.89,
+      "upkeep": 340,
+      "days_rounded": 3
     },
     {
       "town": "Murmansk",
       "nation": "Imperium_Romanum",
-      "bank": 34500.76,
+      "bank": 34383.34,
       "upkeep": 117.42,
-      "days_rounded": 294
+      "days_rounded": 293
     },
     {
       "town": "Myrtle_State",
       "nation": "Imperial_North",
-      "bank": 8128.6,
+      "bank": 7059.46,
       "upkeep": 1069.14,
-      "days_rounded": 8
+      "days_rounded": 7
     },
     {
       "town": "Nadymsky",
       "nation": "Northern_Republic",
-      "bank": 13019.85,
+      "bank": 12618.85,
       "upkeep": 401,
-      "days_rounded": 33
+      "days_rounded": 32
     },
     {
       "town": "Naknek",
       "nation": "West_Coast_Republic",
-      "bank": 3268.59,
+      "bank": 2947.41,
       "upkeep": 321.18,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "Name",
       "nation": null,
-      "bank": 1778,
+      "bank": 1757,
       "upkeep": 21,
-      "days_rounded": 85
+      "days_rounded": 84
     },
     {
       "town": "Nantes",
       "nation": "Imperium_Romanum",
-      "bank": 5576.51,
+      "bank": 5240.73,
       "upkeep": 335.78,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Narin",
       "nation": "Imperia_Telvaria",
-      "bank": 1065.05,
+      "bank": 798.41,
       "upkeep": 266.64,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Narodino",
       "nation": "Asian_Empire",
-      "bank": 828.7,
+      "bank": 784,
       "upkeep": 44.7,
-      "days_rounded": 19
+      "days_rounded": 18
     },
     {
       "town": "Natal",
       "nation": "Gran_Colombia",
-      "bank": 2271722.4,
+      "bank": 2271081.4,
       "upkeep": 641,
-      "days_rounded": 3545
+      "days_rounded": 3544
     },
     {
       "town": "Neptune",
       "nation": "Vanaco",
-      "bank": 7.28,
+      "bank": 1467.28,
       "upkeep": 340,
-      "days_rounded": 0
+      "days_rounded": 5
     },
     {
       "town": "Neumonosis",
       "nation": "Kiwi_Empire",
-      "bank": 5049.79,
+      "bank": 4827.79,
       "upkeep": 222,
-      "days_rounded": 23
+      "days_rounded": 22
     },
     {
       "town": "New_Amsterdam",
       "nation": "Oceanic_Empire",
-      "bank": 2728.78,
+      "bank": 2459.78,
       "upkeep": 269,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "New_Anubeh",
       "nation": "Imperial_North",
-      "bank": 455.15,
+      "bank": 210.01,
       "upkeep": 245.14,
-      "days_rounded": 2
+      "days_rounded": 1
     },
     {
       "town": "New_Baja",
       "nation": "West_Coast_Republic",
-      "bank": 193.29,
+      "bank": 8.46,
       "upkeep": 184.83,
-      "days_rounded": 2
+      "days_rounded": 0
     },
     {
       "town": "New_Boston",
       "nation": "Enclave",
-      "bank": 7192,
+      "bank": 7070,
       "upkeep": 122,
-      "days_rounded": 59
+      "days_rounded": 58
     },
     {
       "town": "New_Breda",
       "nation": "Asian_Empire",
-      "bank": 1742.57,
+      "bank": 1552.95,
       "upkeep": 189.62,
-      "days_rounded": 10
+      "days_rounded": 9
     },
     {
       "town": "New_Cadia",
       "nation": "West_Coast_Republic",
-      "bank": 37741.19,
+      "bank": 37609.89,
       "upkeep": 131.3,
-      "days_rounded": 288
+      "days_rounded": 287
     },
     {
       "town": "New_Cairo",
       "nation": "Thracian_Dominion",
-      "bank": 67168.63,
+      "bank": 67013.63,
       "upkeep": 155,
-      "days_rounded": 434
+      "days_rounded": 433
     },
     {
       "town": "New_Csepel",
       "nation": null,
-      "bank": 799,
+      "bank": 889,
       "upkeep": 72,
-      "days_rounded": 12
+      "days_rounded": 13
     },
     {
       "town": "New_Darwin",
       "nation": "Asian_Empire",
-      "bank": 73403.46,
+      "bank": 73127.32,
       "upkeep": 276.14,
-      "days_rounded": 266
+      "days_rounded": 265
     },
     {
       "town": "New_Eindhoven",
       "nation": "Oceanic_Empire",
-      "bank": 1380.59,
+      "bank": 1248.59,
       "upkeep": 132,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "New_Hague",
       "nation": "Asian_Empire",
-      "bank": 24583.2,
+      "bank": 24192.42,
       "upkeep": 390.78,
-      "days_rounded": 63
+      "days_rounded": 62
     },
     {
       "town": "New_Hanoi",
       "nation": "Asian_Empire",
-      "bank": 499889.05,
+      "bank": 499459.05,
       "upkeep": 430,
-      "days_rounded": 1163
+      "days_rounded": 1162
     },
     {
       "town": "New_Huslia",
       "nation": "West_Coast_Republic",
-      "bank": 13125.67,
+      "bank": 12544.92,
       "upkeep": 580.75,
-      "days_rounded": 23
+      "days_rounded": 22
     },
     {
       "town": "New_Industrial",
       "nation": "Spanish_Empire",
-      "bank": 1834,
-      "upkeep": 203,
-      "days_rounded": 10
+      "bank": 1544,
+      "upkeep": 290,
+      "days_rounded": 6
     },
     {
       "town": "New_Jaffna",
       "nation": "Landinian_Federation",
-      "bank": 1184.69,
+      "bank": 852.69,
       "upkeep": 332,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "New_Merida",
       "nation": "Gran_Colombia",
-      "bank": 3584.15,
+      "bank": 2998.35,
       "upkeep": 585.8,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "New_Ranidae",
       "nation": "Kingdom_of_Jazeera",
-      "bank": 7752,
+      "bank": 7632,
       "upkeep": 120,
-      "days_rounded": 65
+      "days_rounded": 64
     },
     {
       "town": "New_Rorikstead",
       "nation": "Eastern_Syndicate",
-      "bank": 66119.53,
-      "upkeep": 951.72,
-      "days_rounded": 70
+      "bank": 65521.41,
+      "upkeep": 666.2,
+      "days_rounded": 99
     },
     {
       "town": "New_Rotterdam",
       "nation": "Oceanic_Empire",
-      "bank": 6592.73,
+      "bank": 5948.73,
       "upkeep": 644,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "New_Salisbury",
       "nation": "Asian_Empire",
-      "bank": 3142940.9,
+      "bank": 3142540.02,
       "upkeep": 400.87,
-      "days_rounded": 7841
+      "days_rounded": 7840
     },
     {
       "town": "New_Samarinda",
       "nation": "Asian_Empire",
-      "bank": 14966.26,
+      "bank": 14645.41,
       "upkeep": 320.84,
-      "days_rounded": 47
+      "days_rounded": 46
     },
     {
       "town": "New_Taiwan",
       "nation": "Eastern_Syndicate",
-      "bank": 1074.81,
-      "upkeep": 357.41,
-      "days_rounded": 4
+      "bank": 5124.62,
+      "upkeep": 250.18,
+      "days_rounded": 21
     },
     {
       "town": "New_Tel_Aviv",
       "nation": "West_Coast_Republic",
-      "bank": 1421.25,
+      "bank": 1313.18,
       "upkeep": 108.07,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "New_Utrecht",
       "nation": "Oceanic_Empire",
-      "bank": 2143.27,
+      "bank": 1826.27,
       "upkeep": 317,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "New_Venice",
       "nation": "Asian_Empire",
-      "bank": 1160.34,
+      "bank": 915.92,
       "upkeep": 244.41,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "New_Wallachia",
       "nation": "Thracian_Dominion",
-      "bank": 2297.46,
+      "bank": 2157.98,
       "upkeep": 139.38,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "New_Zadupie",
       "nation": "United_States",
-      "bank": 21694.53,
+      "bank": 21544.53,
       "upkeep": 150,
-      "days_rounded": 145
+      "days_rounded": 144
     },
     {
       "town": "New_Zwolle",
       "nation": "Asian_Empire",
-      "bank": 378.44,
+      "bank": 232.08,
       "upkeep": 146.36,
-      "days_rounded": 3
+      "days_rounded": 2
     },
     {
       "town": "Newburn",
       "nation": "Imperial_Federation",
-      "bank": 36669.88,
+      "bank": 48785.34,
       "upkeep": 256.54,
-      "days_rounded": 143
+      "days_rounded": 191
     },
     {
       "town": "Newer_Norston",
       "nation": "Elite_Penguin_Force",
-      "bank": 528.8,
+      "bank": 463.7,
       "upkeep": 65.1,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "NewMarauder_Bay",
       "nation": "Asian_Empire",
-      "bank": 53776.91,
+      "bank": 53686.79,
       "upkeep": 90.12,
-      "days_rounded": 597
+      "days_rounded": 596
     },
     {
       "town": "NishiNoHoshi",
       "nation": "Asian_Empire",
-      "bank": 1841.42,
+      "bank": 1603.49,
       "upkeep": 237.92,
-      "days_rounded": 8
+      "days_rounded": 7
     },
     {
       "town": "Noctavia",
       "nation": "Empire_Of_Columbia",
-      "bank": 110435.35,
+      "bank": 110173.76,
       "upkeep": 261.59,
-      "days_rounded": 423
+      "days_rounded": 422
     },
     {
       "town": "Noli",
       "nation": "Imperia_Telvaria",
-      "bank": 8861.41,
+      "bank": 8883.37,
       "upkeep": 206.04,
       "days_rounded": 44
     },
     {
       "town": "Nopolia",
       "nation": "Imperia_Telvaria",
-      "bank": 690.81,
+      "bank": 397.9,
       "upkeep": 292.9,
-      "days_rounded": 3
+      "days_rounded": 2
     },
     {
       "town": "Norman_Wells",
@@ -2287,149 +2301,156 @@
     {
       "town": "Norston",
       "nation": "Imperia_Telvaria",
-      "bank": 1337.64,
+      "bank": 1170.99,
       "upkeep": 166.65,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "North_Austria",
       "nation": "Alchak_Federation",
-      "bank": 318.43,
+      "bank": 156.43,
       "upkeep": 162,
-      "days_rounded": 2
+      "days_rounded": 1
     },
     {
       "town": "North_Moscow",
       "nation": "Quintessence_Syndicate",
-      "bank": 54322.26,
+      "bank": 54248.26,
       "upkeep": 74,
-      "days_rounded": 735
+      "days_rounded": 734
     },
     {
       "town": "North_Samarinda",
       "nation": "Asian_Empire",
-      "bank": 8934.65,
+      "bank": 8843.08,
       "upkeep": 91.56,
-      "days_rounded": 98
+      "days_rounded": 97
     },
     {
       "town": "North_Spero",
       "nation": "Republic_Of_Sakha",
-      "bank": 7576.48,
+      "bank": 7288.48,
       "upkeep": 288,
-      "days_rounded": 27
+      "days_rounded": 26
     },
     {
       "town": "North_Star",
       "nation": "Republic_Of_Sakha",
-      "bank": 54422.23,
+      "bank": 54033.23,
       "upkeep": 389,
-      "days_rounded": 140
+      "days_rounded": 139
     },
     {
       "town": "Northern_Boschia",
       "nation": "Eastern_Syndicate",
-      "bank": 2018.69,
-      "upkeep": 77.25,
-      "days_rounded": 27
+      "bank": 1964.62,
+      "upkeep": 54.07,
+      "days_rounded": 37
+    },
+    {
+      "town": "NORTHERNLIGHT",
+      "nation": "Imperial_North",
+      "bank": 138.3,
+      "upkeep": 23.69,
+      "days_rounded": 6
     },
     {
       "town": "Northport_Beach",
       "nation": "Imperial_North",
-      "bank": 2902.04,
+      "bank": 2878.35,
       "upkeep": 23.69,
-      "days_rounded": 123
+      "days_rounded": 122
     },
     {
       "town": "Nova_Port",
       "nation": "Canadian_Dominion",
-      "bank": 3639.89,
+      "bank": 3230.9,
       "upkeep": 227,
-      "days_rounded": 17
+      "days_rounded": 15
     },
     {
       "town": "Nova_Prospekt",
       "nation": "Imperial_North",
-      "bank": 463.23,
+      "bank": 339.63,
       "upkeep": 123.6,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Nova_Scotia",
       "nation": "Imperial_North",
-      "bank": 7751.37,
+      "bank": 6958.27,
       "upkeep": 793.1,
-      "days_rounded": 10
+      "days_rounded": 9
     },
     {
       "town": "Nova_Trinitas",
       "nation": "Canadian_Dominion",
-      "bank": 39094,
+      "bank": 80649,
       "upkeep": 204,
-      "days_rounded": 192
+      "days_rounded": 396
     },
     {
       "town": "Nova_Valyria",
       "nation": "Imperial_North",
-      "bank": 6874.47,
+      "bank": 5380.53,
       "upkeep": 1496.59,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Nova_Valyria_Port",
       "nation": "Imperial_North",
-      "bank": 1912.46,
+      "bank": 1552.99,
       "upkeep": 359.47,
-      "days_rounded": 6
+      "days_rounded": 5
     },
     {
       "town": "Novosibirsk",
       "nation": "The_Dominion_Of_Rovaryn",
-      "bank": 25695.05,
+      "bank": 25590.05,
       "upkeep": 105,
-      "days_rounded": 245
+      "days_rounded": 244
     },
     {
       "town": "Noxarys",
       "nation": "Kingdom_of_Jazeera",
-      "bank": 223287.58,
+      "bank": 222987.58,
       "upkeep": 300,
-      "days_rounded": 745
+      "days_rounded": 744
     },
     {
       "town": "Nueva_Lanus",
       "nation": "Quintessence_Syndicate",
-      "bank": 17626.77,
+      "bank": 17447.07,
       "upkeep": 195.7,
-      "days_rounded": 91
+      "days_rounded": 90
     },
     {
       "town": "Nueva_Mendoza",
       "nation": "Quintessence_Syndicate",
-      "bank": 551.27,
+      "bank": 463.14,
       "upkeep": 588.13,
       "days_rounded": 1
     },
     {
       "town": "Null",
       "nation": "Alchak_Federation",
-      "bank": 208.29,
+      "bank": 1927.3,
       "upkeep": 281,
-      "days_rounded": 1
+      "days_rounded": 7
     },
     {
       "town": "Nuuk",
       "nation": "British_Empire",
-      "bank": 3233.95,
+      "bank": 3016.95,
       "upkeep": 217,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "Nyako",
       "nation": "Eastern_Syndicate",
-      "bank": 801719.91,
-      "upkeep": 107.12,
-      "days_rounded": 7485
+      "bank": 801644.93,
+      "upkeep": 74.98,
+      "days_rounded": 10692
     },
     {
       "town": "Oasis",
@@ -2441,156 +2462,156 @@
     {
       "town": "Oblask",
       "nation": "Eastern_Syndicate",
-      "bank": 293.04,
-      "upkeep": 95.79,
+      "bank": 225.99,
+      "upkeep": 67.05,
       "days_rounded": 4
     },
     {
       "town": "Oblivion",
       "nation": "Void_Empire",
-      "bank": 2901,
+      "bank": 2695,
       "upkeep": 206,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "OE_Vengeance",
       "nation": "Eastern_Syndicate",
-      "bank": 2502.61,
-      "upkeep": 361.53,
-      "days_rounded": 7
+      "bank": 2249.54,
+      "upkeep": 253.07,
+      "days_rounded": 9
     },
     {
       "town": "Old_Askandir",
       "nation": "Thracian_Dominion",
-      "bank": 25892.31,
+      "bank": 25496.29,
       "upkeep": 395.92,
-      "days_rounded": 66
+      "days_rounded": 65
     },
     {
       "town": "Old_Nadym",
       "nation": "Eastern_Syndicate",
-      "bank": 7028.72,
-      "upkeep": 138.02,
-      "days_rounded": 51
+      "bank": 6932.1,
+      "upkeep": 96.61,
+      "days_rounded": 72
     },
     {
       "town": "Old_Rorikstead",
       "nation": "Asian_Empire",
-      "bank": 2765.64,
+      "bank": 2591.16,
       "upkeep": 174.48,
-      "days_rounded": 16
+      "days_rounded": 15
     },
     {
       "town": "Oldale",
       "nation": "Imperial_Federation",
-      "bank": 65561.6,
+      "bank": 65383.78,
       "upkeep": 286.84,
-      "days_rounded": 229
+      "days_rounded": 228
     },
     {
       "town": "Olympus",
       "nation": "Oceanic_Empire",
-      "bank": 95799.89,
+      "bank": 95467.89,
       "upkeep": 332,
-      "days_rounded": 289
+      "days_rounded": 288
     },
     {
       "town": "Olympus_Dio",
       "nation": "Gran_Colombia",
-      "bank": 8948.66,
+      "bank": 8372.96,
       "upkeep": 575.7,
-      "days_rounded": 16
+      "days_rounded": 15
     },
     {
       "town": "Oman",
       "nation": "Eastern_Syndicate",
-      "bank": 639555.51,
-      "upkeep": 194.67,
-      "days_rounded": 3286
+      "bank": 639419.25,
+      "upkeep": 136.26,
+      "days_rounded": 4693
     },
     {
       "town": "Omega",
       "nation": "Kingdom_of_Jazeera",
-      "bank": 1532,
+      "bank": 1487,
       "upkeep": 45,
-      "days_rounded": 35
+      "days_rounded": 34
     },
     {
       "town": "Ordelle",
       "nation": "Asian_Empire",
-      "bank": 1309.73,
+      "bank": 978.06,
       "upkeep": 331.66,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Ordensstaat_Livland",
       "nation": "Imperium_Romanum",
-      "bank": 10847.37,
+      "bank": 10685.66,
       "upkeep": 161.71,
-      "days_rounded": 68
+      "days_rounded": 67
     },
     {
       "town": "Ordenstaat_Borneo",
       "nation": "Eastern_Syndicate",
-      "bank": 2546.24,
-      "upkeep": 136.99,
-      "days_rounded": 19
+      "bank": 2450.34,
+      "upkeep": 95.89,
+      "days_rounded": 26
     },
     {
       "town": "Ordinance",
       "nation": "Imperial_North",
-      "bank": 3956.71,
+      "bank": 3670.37,
       "upkeep": 286.34,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "Orebro",
       "nation": "Imperium_Romanum",
-      "bank": 2129.82,
+      "bank": 2058.75,
       "upkeep": 71.07,
-      "days_rounded": 30
+      "days_rounded": 29
     },
     {
       "town": "Orient",
       "nation": null,
-      "bank": 141,
+      "bank": 120,
       "upkeep": 21,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "Orilla_Del_Cerúleo",
       "nation": "Empire_Of_Columbia",
-      "bank": 23574.67,
+      "bank": 23516.1,
       "upkeep": 58.58,
-      "days_rounded": 403
+      "days_rounded": 402
     },
     {
       "town": "Ottawa",
       "nation": "Imperial_North",
-      "bank": 2884.26,
+      "bank": 2192.1,
       "upkeep": 692.16,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Oxford",
       "nation": "British_Empire",
-      "bank": 1601.64,
+      "bank": 1210.64,
       "upkeep": 391,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Palestine",
       "nation": "Thracian_Dominion",
-      "bank": 9512.46,
+      "bank": 9184.11,
       "upkeep": 328.25,
-      "days_rounded": 29
+      "days_rounded": 28
     },
     {
       "town": "Palliser",
       "nation": "The_Protocol_State",
-      "bank": 22178,
+      "bank": 21868,
       "upkeep": 310,
-      "days_rounded": 72
+      "days_rounded": 71
     },
     {
       "town": "Pan_Point",
@@ -2602,9 +2623,9 @@
     {
       "town": "Panama",
       "nation": "the caribbean empire. No taxes",
-      "bank": 276208.98,
+      "bank": 275619.98,
       "upkeep": 589,
-      "days_rounded": 469
+      "days_rounded": 468
     },
     {
       "town": "Panama_Canal",
@@ -2616,14 +2637,14 @@
     {
       "town": "Panda_Palace",
       "nation": "Imperia_Telvaria",
-      "bank": 2451.41,
+      "bank": 2255.47,
       "upkeep": 195.94,
-      "days_rounded": 13
+      "days_rounded": 12
     },
     {
       "town": "Pemba",
       "nation": "Imperia_Telvaria",
-      "bank": 20792.62,
+      "bank": 20915.75,
       "upkeep": 1079.69,
       "days_rounded": 20
     },
@@ -2637,37 +2658,37 @@
     {
       "town": "Pescara",
       "nation": "Alchak_Federation",
-      "bank": 344.09,
+      "bank": 154.09,
       "upkeep": 190,
-      "days_rounded": 2
+      "days_rounded": 1
     },
     {
       "town": "Phoenix_Point",
       "nation": "Gran_Colombia",
-      "bank": 691078.56,
+      "bank": 690472.56,
       "upkeep": 606,
-      "days_rounded": 1141
+      "days_rounded": 1140
     },
     {
       "town": "Pirate_Bay",
       "nation": "Potarian_Seaguards",
-      "bank": 2964.16,
+      "bank": 1988.91,
       "upkeep": 328.25,
-      "days_rounded": 10
+      "days_rounded": 7
     },
     {
       "town": "Pluto",
       "nation": "Imperia_Telvaria",
-      "bank": 2889.4,
+      "bank": 2556.1,
       "upkeep": 333.3,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Plvs_Vltra",
       "nation": "Alchak_Federation",
-      "bank": 18355.93,
+      "bank": 18080.93,
       "upkeep": 275,
-      "days_rounded": 67
+      "days_rounded": 66
     },
     {
       "town": "Polabertopia",
@@ -2679,660 +2700,667 @@
     {
       "town": "Polish_Republic_Of_Asia",
       "nation": null,
-      "bank": 685,
+      "bank": 661,
       "upkeep": 24,
-      "days_rounded": 29
+      "days_rounded": 28
     },
     {
       "town": "Port_Aphrodite",
       "nation": "Imperia_Telvaria",
-      "bank": 2042.1,
+      "bank": 2133.5,
       "upkeep": 363.6,
       "days_rounded": 6
     },
     {
       "town": "Port_Boschia",
       "nation": "Eastern_Syndicate",
-      "bank": 302944.85,
-      "upkeep": 533.54,
-      "days_rounded": 568
+      "bank": 302571.37,
+      "upkeep": 373.47,
+      "days_rounded": 811
     },
     {
       "town": "Port_Deasert_Pengu",
       "nation": "Asian_Empire",
-      "bank": 8037.03,
+      "bank": 7791.88,
       "upkeep": 245.14,
-      "days_rounded": 33
+      "days_rounded": 32
     },
     {
       "town": "Port_Europa",
       "nation": "Alchak_Federation",
-      "bank": 3500.83,
+      "bank": 3037.83,
       "upkeep": 463,
-      "days_rounded": 8
+      "days_rounded": 7
     },
     {
       "town": "Port_Fishing_Village",
       "nation": "Eastern_Syndicate",
-      "bank": 3584.75,
-      "upkeep": 296.64,
-      "days_rounded": 13
+      "bank": 3377.11,
+      "upkeep": 207.64,
+      "days_rounded": 17
     },
     {
       "town": "Port_Florence",
       "nation": "Imperium_Romanum",
-      "bank": 2154.36,
+      "bank": 1904.07,
       "upkeep": 250.29,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Port_Frogmouth",
       "nation": "Potarian_Seaguards",
-      "bank": 3399.82,
+      "bank": 3166.51,
       "upkeep": 233.31,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "Port_Kuressaare",
       "nation": "Imperium_Romanum",
-      "bank": 60325.18,
+      "bank": 60151.11,
       "upkeep": 174.07,
-      "days_rounded": 347
+      "days_rounded": 346
     },
     {
       "town": "Port_Kwa",
       "nation": "Alchak_Federation",
-      "bank": 9872.32,
+      "bank": 9535.32,
       "upkeep": 337,
-      "days_rounded": 30
+      "days_rounded": 29
     },
     {
       "town": "Port_Legalys",
       "nation": "Landinian_Federation",
-      "bank": 23043.66,
+      "bank": 22543.66,
       "upkeep": 500,
-      "days_rounded": 47
+      "days_rounded": 46
     },
     {
       "town": "Port_Merrick",
       "nation": "Kiwi_Empire",
-      "bank": 13075.17,
+      "bank": 39544.17,
       "upkeep": 95,
-      "days_rounded": 138
+      "days_rounded": 417
     },
     {
       "town": "Port_Misrata",
       "nation": "Imperium_Romanum",
-      "bank": 16113.36,
+      "bank": 15502.57,
       "upkeep": 610.79,
-      "days_rounded": 27
+      "days_rounded": 26
     },
     {
       "town": "Port_Mournful",
       "nation": "Landinian_Federation",
-      "bank": 41532.21,
+      "bank": 41332.21,
       "upkeep": 200,
-      "days_rounded": 208
+      "days_rounded": 207
     },
     {
       "town": "Port_Nelson",
       "nation": "Barony_Of_Azores",
-      "bank": 8640.88,
+      "bank": 8404.88,
       "upkeep": 236,
-      "days_rounded": 37
+      "days_rounded": 36
     },
     {
       "town": "Port_Nightjar",
       "nation": "Potarian_Seaguards",
-      "bank": 5448.2,
+      "bank": 5172.47,
       "upkeep": 275.73,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "Port_Oilbird",
       "nation": "Potarian_Seaguards",
-      "bank": 28737.48,
+      "bank": 28671.82,
       "upkeep": 65.65,
-      "days_rounded": 438
+      "days_rounded": 437
     },
     {
       "town": "Port_Potoo",
       "nation": "Potarian_Seaguards",
-      "bank": 131119.78,
+      "bank": 130237.04,
       "upkeep": 882.74,
-      "days_rounded": 149
+      "days_rounded": 148
     },
     {
       "town": "Port_Reconciliation",
       "nation": "Eastern_Syndicate",
-      "bank": 607.51,
-      "upkeep": 66.95,
-      "days_rounded": 10
+      "bank": 641.64,
+      "upkeep": 46.86,
+      "days_rounded": 14
     },
     {
       "town": "Port_Royal",
       "nation": "Imperium_Romanum",
-      "bank": 23474.59,
+      "bank": 23380.86,
       "upkeep": 93.73,
-      "days_rounded": 251
+      "days_rounded": 250
     },
     {
       "town": "Port_Ruby",
       "nation": "Imperial_Federation",
-      "bank": 30556.05,
+      "bank": 37292.29,
       "upkeep": 277.75,
-      "days_rounded": 111
+      "days_rounded": 135
     },
     {
       "town": "Port_Sangatta",
       "nation": "Landinian_Federation",
-      "bank": 11724.48,
+      "bank": 11431.48,
       "upkeep": 293,
-      "days_rounded": 41
+      "days_rounded": 40
     },
     {
       "town": "Port_Satsuma",
       "nation": "Asian_Empire",
-      "bank": 3428.28,
+      "bank": 3191.07,
       "upkeep": 237.2,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "Port_Shinano",
       "nation": "Asian_Empire",
-      "bank": 3956.29,
+      "bank": 3711.16,
       "upkeep": 245.14,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Port_SnowBeam",
       "nation": "West_Coast_Republic",
-      "bank": 4823.91,
+      "bank": 4692.21,
       "upkeep": 171.7,
-      "days_rounded": 29
+      "days_rounded": 28
     },
     {
       "town": "Port_Socotra",
       "nation": "Imperia_Telvaria",
-      "bank": 17018.01,
+      "bank": 16623.1,
       "upkeep": 394.91,
-      "days_rounded": 44
+      "days_rounded": 43
     },
     {
       "town": "Port_Tora",
-      "nation": "Landinian_Federation",
-      "bank": 39481.95,
-      "upkeep": 437,
-      "days_rounded": 91
+      "nation": "Asian_Empire",
+      "bank": 16010.95,
+      "upkeep": 360.5,
+      "days_rounded": 45
     },
     {
       "town": "Port_Valtria",
       "nation": "Imperium_Romanum",
-      "bank": 30290.72,
+      "bank": 29812.8,
       "upkeep": 477.92,
-      "days_rounded": 64
+      "days_rounded": 63
     },
     {
       "town": "Port_Yamdena",
       "nation": "Landinian_Federation",
-      "bank": 4674.09,
+      "bank": 4565.09,
       "upkeep": 109,
-      "days_rounded": 43
+      "days_rounded": 42
     },
     {
       "town": "Potarian_Citadel",
       "nation": "Potarian_Seaguards",
-      "bank": 77671.46,
+      "bank": 77626.01,
       "upkeep": 45.45,
-      "days_rounded": 1709
+      "days_rounded": 1708
     },
     {
       "town": "Potatoland",
       "nation": "Imperia_Telvaria",
-      "bank": 3430.27,
+      "bank": 3383.81,
       "upkeep": 46.46,
-      "days_rounded": 74
+      "days_rounded": 73
     },
     {
       "town": "Potoo_Slums",
       "nation": "Potarian_Seaguards",
-      "bank": 30328.05,
+      "bank": 30067.48,
       "upkeep": 260.58,
-      "days_rounded": 117
+      "days_rounded": 116
     },
     {
       "town": "Poznan",
       "nation": "Imperium_Romanum",
-      "bank": 66470.89,
+      "bank": 66065.07,
       "upkeep": 405.82,
-      "days_rounded": 164
+      "days_rounded": 163
     },
     {
       "town": "Príamo",
       "nation": "Imperial_North",
-      "bank": 4885.11,
+      "bank": 4345.39,
       "upkeep": 539.72,
-      "days_rounded": 10
+      "days_rounded": 9
     },
     {
       "town": "Progresso",
       "nation": "Alexandrine_Dominion",
-      "bank": 3297.03,
+      "bank": 3068.03,
       "upkeep": 229,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "Puerto_Cohete",
       "nation": "Landinian_Federation",
-      "bank": 97087.18,
+      "bank": 96794.18,
       "upkeep": 293,
-      "days_rounded": 332
+      "days_rounded": 331
     },
     {
       "town": "Puerto_Cultista",
       "nation": "Gran_Colombia",
-      "bank": 2373.82,
+      "bank": 1868.82,
       "upkeep": 505,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Puerto_Lando",
       "nation": "Landinian_Federation",
-      "bank": 104853.65,
+      "bank": 104324.65,
       "upkeep": 534,
-      "days_rounded": 197
+      "days_rounded": 196
     },
     {
       "town": "Puerto_Simon",
       "nation": "Imperial_Federation",
-      "bank": 4476.05,
+      "bank": 4389.2,
       "upkeep": 86.86,
-      "days_rounded": 52
+      "days_rounded": 51
     },
     {
       "town": "Purronto",
       "nation": "Quintessence_Syndicate",
-      "bank": 1551.76,
+      "bank": 1494.08,
       "upkeep": 57.68,
-      "days_rounded": 27
+      "days_rounded": 26
     },
     {
       "town": "Pushpam",
       "nation": "Asian_Empire",
-      "bank": 961.49,
+      "bank": 692.55,
       "upkeep": 268.93,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Pushpam_Vengeance",
       "nation": "Asian_Empire",
-      "bank": 4617.79,
+      "bank": 4506.76,
       "upkeep": 111.03,
-      "days_rounded": 42
+      "days_rounded": 41
+    },
+    {
+      "town": "Qasr_Al_Azraq",
+      "nation": "Eastern_Syndicate",
+      "bank": 22408.92,
+      "upkeep": 72.82,
+      "days_rounded": 308
     },
     {
       "town": "Qin_Dynasty",
       "nation": "Asian_Empire",
-      "bank": 3269.8,
+      "bank": 2995.82,
       "upkeep": 273.98,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Qin_Farm",
       "nation": "Asian_Empire",
-      "bank": 464,
+      "bank": 434,
       "upkeep": 30,
-      "days_rounded": 16
+      "days_rounded": 15
     },
     {
       "town": "Qotroya",
       "nation": "Imperia_Telvaria",
-      "bank": 26284.22,
+      "bank": 26360.26,
       "upkeep": 298.96,
-      "days_rounded": 88
+      "days_rounded": 89
     },
     {
       "town": "Querencia",
       "nation": "Eastern_Syndicate",
-      "bank": 12104.56,
-      "upkeep": 306.94,
-      "days_rounded": 40
+      "bank": 11889.7,
+      "upkeep": 214.85,
+      "days_rounded": 56
     },
     {
       "town": "Quin_Pirate_Hideout",
       "nation": "Quintessence_Syndicate",
-      "bank": 7349.87,
+      "bank": 7275.71,
       "upkeep": 74.16,
-      "days_rounded": 100
+      "days_rounded": 99
     },
     {
       "town": "Quīntus_Castrum",
       "nation": "Imperial_North",
-      "bank": 27940.61,
+      "bank": 27770.66,
       "upkeep": 169.95,
-      "days_rounded": 165
+      "days_rounded": 164
     },
     {
       "town": "Recife",
       "nation": "Gran_Colombia",
-      "bank": 5522.33,
+      "bank": 5359.33,
       "upkeep": 163,
-      "days_rounded": 34
+      "days_rounded": 33
     },
     {
       "town": "Reed_Headquarters",
       "nation": "Asian_Empire",
-      "bank": 2358.26,
+      "bank": 2243.62,
       "upkeep": 114.63,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "Regresso",
       "nation": "Gran_Colombia",
-      "bank": 5393.63,
+      "bank": 5244.16,
       "upkeep": 149.48,
-      "days_rounded": 37
+      "days_rounded": 36
     },
     {
       "town": "Reshi_Isles",
       "nation": "Roshar",
-      "bank": 209005.09,
+      "bank": 208804.09,
       "upkeep": 201,
-      "days_rounded": 1040
+      "days_rounded": 1039
     },
     {
       "town": "Resurgence",
       "nation": "West_Coast_Republic",
-      "bank": 624245.57,
+      "bank": 623955.7,
       "upkeep": 289.87,
-      "days_rounded": 2154
+      "days_rounded": 2153
     },
     {
       "town": "Rhiannon",
       "nation": "Imperia_Telvaria",
-      "bank": 1851.13,
+      "bank": 1680.44,
       "upkeep": 170.69,
-      "days_rounded": 11
+      "days_rounded": 10
     },
     {
       "town": "Rivendell",
       "nation": "Imperia_Telvaria",
-      "bank": 30379.18,
+      "bank": 29679.25,
       "upkeep": 699.93,
-      "days_rounded": 44
+      "days_rounded": 43
     },
     {
       "town": "Riverbend_Estate",
       "nation": "Gran_Colombia",
-      "bank": 736820.12,
+      "bank": 736526.21,
       "upkeep": 293.91,
-      "days_rounded": 2507
+      "days_rounded": 2506
     },
     {
       "town": "Rivière_Du_Lac",
       "nation": "Imperial_North",
-      "bank": 25852.81,
+      "bank": 25548.96,
       "upkeep": 303.85,
-      "days_rounded": 86
+      "days_rounded": 85
     },
     {
       "town": "Rock_Island",
       "nation": "Empire_Of_Columbia",
-      "bank": 3707.7,
+      "bank": 3592.56,
       "upkeep": 115.14,
-      "days_rounded": 33
+      "days_rounded": 32
     },
     {
       "town": "Rohan",
       "nation": "Eastern_Syndicate",
-      "bank": 10586.45,
-      "upkeep": 309,
-      "days_rounded": 35
+      "bank": 10370.15,
+      "upkeep": 216.3,
+      "days_rounded": 48
     },
     {
       "town": "RudraKov_City",
       "nation": "Imperium_Romanum",
-      "bank": 655.34,
+      "bank": 493.63,
       "upkeep": 161.71,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Sacred_Flame",
       "nation": "Asian_Empire",
-      "bank": 7977.72,
+      "bank": 7787.37,
       "upkeep": 190.34,
-      "days_rounded": 42
+      "days_rounded": 41
     },
     {
       "town": "Saint_Lambert",
       "nation": "Imperial_North",
-      "bank": 284860.76,
+      "bank": 284166.54,
       "upkeep": 694.22,
-      "days_rounded": 411
+      "days_rounded": 410
     },
     {
       "town": "Sakhalin",
       "nation": "Asian_Empire",
-      "bank": 4141.71,
+      "bank": 3840.33,
       "upkeep": 301.37,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "San_Hierro",
       "nation": "Oceanic_Empire",
-      "bank": 80025.8,
+      "bank": 79965.8,
       "upkeep": 60,
-      "days_rounded": 1334
+      "days_rounded": 1333
     },
     {
       "town": "Sandakan",
       "nation": "Asian_Empire",
-      "bank": 8365.31,
+      "bank": 8312.68,
       "upkeep": 52.63,
-      "days_rounded": 159
+      "days_rounded": 158
     },
     {
       "town": "Santa_Cruz_Das_Flores",
       "nation": "Barony_Of_Azores",
-      "bank": 58571.02,
+      "bank": 58537.02,
       "upkeep": 34,
-      "days_rounded": 1723
+      "days_rounded": 1722
     },
     {
       "town": "Santo",
       "nation": "Kiwi_Empire",
-      "bank": 1724.67,
+      "bank": 1662.67,
       "upkeep": 62,
-      "days_rounded": 28
+      "days_rounded": 27
     },
     {
       "town": "Sapporo",
       "nation": "Asian_Empire",
-      "bank": 2343.39,
+      "bank": 1983.61,
       "upkeep": 359.77,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "Sardinia",
       "nation": "Spanish_Empire",
-      "bank": 1856.35,
-      "upkeep": 273,
-      "days_rounded": 7
+      "bank": 1466.35,
+      "upkeep": 390,
+      "days_rounded": 4
     },
     {
       "town": "Saturn",
       "nation": "Vanaco",
-      "bank": 600,
+      "bank": 1600,
       "upkeep": 340,
-      "days_rounded": 2
+      "days_rounded": 5
     },
     {
       "town": "Sawu",
       "nation": "Asian_Empire",
-      "bank": 738.59,
+      "bank": 832.52,
       "upkeep": 23.07,
-      "days_rounded": 33
+      "days_rounded": 37
     },
     {
       "town": "Scapa_Scrapyards",
       "nation": "Imperium_Romanum",
-      "bank": 62307.25,
+      "bank": 63666.46,
       "upkeep": 294.58,
-      "days_rounded": 212
+      "days_rounded": 217
     },
     {
       "town": "Scotland",
       "nation": "Imperium_Romanum",
-      "bank": 329197.18,
+      "bank": 328801.66,
       "upkeep": 395.52,
-      "days_rounded": 833
+      "days_rounded": 832
     },
     {
       "town": "Seaside",
       "nation": "Asian_Empire",
-      "bank": 6641,
+      "bank": 6554,
       "upkeep": 87,
-      "days_rounded": 77
+      "days_rounded": 76
     },
     {
       "town": "SecretEvilEmpire",
       "nation": "Gran_Colombia",
-      "bank": 2347.09,
+      "bank": 2259.22,
       "upkeep": 87.87,
-      "days_rounded": 27
+      "days_rounded": 26
     },
     {
       "town": "Seenee",
       "nation": "Landinian_Federation",
-      "bank": 29980.04,
+      "bank": 29838.04,
       "upkeep": 142,
-      "days_rounded": 212
+      "days_rounded": 211
     },
     {
       "town": "Selene",
       "nation": "Gran_Colombia",
-      "bank": 7668.72,
+      "bank": 7542.47,
       "upkeep": 126.25,
-      "days_rounded": 61
+      "days_rounded": 60
     },
     {
       "town": "Senegal",
       "nation": "Quintessence_Syndicate",
-      "bank": 8905.44,
+      "bank": 8646.91,
       "upkeep": 258.53,
-      "days_rounded": 35
+      "days_rounded": 34
     },
     {
       "town": "Serenite",
       "nation": "Asian_Empire",
-      "bank": 9059.91,
+      "bank": 8600.63,
       "upkeep": 459.27,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "Severny_Republic",
       "nation": "Northern_Republic",
-      "bank": 4196,
+      "bank": 3826,
       "upkeep": 370,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Sharance",
       "nation": "Kingdom_Of_Ethiopia",
-      "bank": 1247,
+      "bank": 1217,
       "upkeep": 30,
-      "days_rounded": 42
+      "days_rounded": 41
     },
     {
       "town": "Sharktopia",
       "nation": "Imperium_Romanum",
-      "bank": 3808.95,
+      "bank": 3756.42,
       "upkeep": 52.53,
-      "days_rounded": 73
+      "days_rounded": 72
     },
     {
       "town": "Shibbu",
       "nation": "Quintessence_Syndicate",
-      "bank": 2251.11,
+      "bank": 2186.11,
       "upkeep": 65,
-      "days_rounded": 35
+      "days_rounded": 34
     },
     {
       "town": "Shiganshina",
       "nation": "Asian_Empire",
-      "bank": 27397.92,
+      "bank": 27126.1,
       "upkeep": 271.81,
-      "days_rounded": 101
+      "days_rounded": 100
     },
     {
       "town": "Shindar",
       "nation": "Eastern_Syndicate",
-      "bank": 2889.81,
-      "upkeep": 259.56,
-      "days_rounded": 12
+      "bank": 2708.12,
+      "upkeep": 181.69,
+      "days_rounded": 15
     },
     {
       "town": "Silverstone",
       "nation": "Asian_Empire",
-      "bank": 29472.93,
+      "bank": 29167.23,
       "upkeep": 305.7,
-      "days_rounded": 97
+      "days_rounded": 96
     },
     {
       "town": "Sinclair",
       "nation": "Imperial_North",
-      "bank": 1960.46,
+      "bank": 5175.6,
       "upkeep": 784.86,
-      "days_rounded": 3
+      "days_rounded": 7
     },
     {
       "town": "Sindhlands",
       "nation": "Asian_Empire",
-      "bank": 60762.1,
+      "bank": 60678.1,
       "upkeep": 84,
-      "days_rounded": 724
+      "days_rounded": 723
     },
     {
       "town": "Singapore",
       "nation": "Asian_Empire",
-      "bank": 1106.37,
+      "bank": 701.16,
       "upkeep": 405.2,
-      "days_rounded": 3
+      "days_rounded": 2
     },
     {
       "town": "Sinoe",
       "nation": "Quintessence_Syndicate",
-      "bank": 9585.98,
+      "bank": 9114.24,
       "upkeep": 471.74,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "Sistan",
       "nation": "Persian_Empire",
-      "bank": 7132.9,
+      "bank": 6652.9,
       "upkeep": 480,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "Skinwalker_City",
       "nation": "Void_Empire",
-      "bank": 17868.26,
+      "bank": 17578.26,
       "upkeep": 290,
-      "days_rounded": 62
+      "days_rounded": 61
     },
     {
       "town": "Smaragdus",
       "nation": "British_Empire",
-      "bank": 120853.48,
+      "bank": 120688.48,
       "upkeep": 165,
-      "days_rounded": 733
+      "days_rounded": 732
     },
     {
       "town": "Smaug_Defence",
       "nation": "Quintessence_Syndicate",
-      "bank": 3341.85,
+      "bank": 3043.15,
       "upkeep": 298.7,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Snowpeak",
@@ -3344,163 +3372,163 @@
     {
       "town": "Socotran_Slovakia",
       "nation": "Imperia_Telvaria",
-      "bank": 558.09,
+      "bank": 315.69,
       "upkeep": 242.4,
-      "days_rounded": 3
+      "days_rounded": 2
     },
     {
       "town": "Sohar",
       "nation": "Persian_Empire",
-      "bank": 21838.79,
+      "bank": 21528.79,
       "upkeep": 310,
-      "days_rounded": 71
+      "days_rounded": 70
     },
     {
       "town": "Sol",
       "nation": "Vanaco",
-      "bank": 622.57,
+      "bank": 4602.57,
       "upkeep": 1020,
-      "days_rounded": 1
+      "days_rounded": 5
     },
     {
       "town": "Solarity",
       "nation": "Imperium_Romanum",
-      "bank": 4823.1,
+      "bank": 4387.41,
       "upkeep": 435.69,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Somali_Naval_Junta",
       "nation": "Kingdom_Of_Ethiopia",
-      "bank": 3264.85,
+      "bank": 3010.85,
       "upkeep": 254,
-      "days_rounded": 13
+      "days_rounded": 12
     },
     {
       "town": "South_Nadym",
       "nation": "Eastern_Syndicate",
-      "bank": 7150.18,
-      "upkeep": 126.69,
-      "days_rounded": 57
+      "bank": 7061.49,
+      "upkeep": 88.68,
+      "days_rounded": 80
     },
     {
       "town": "South_Potzland",
       "nation": "Gran_Colombia",
-      "bank": 4028.55,
+      "bank": 3749.79,
       "upkeep": 278.76,
-      "days_rounded": 15
+      "days_rounded": 14
     },
     {
       "town": "South_Sakhalin",
       "nation": "Asian_Empire",
-      "bank": 6175.87,
+      "bank": 6056.18,
       "upkeep": 119.68,
-      "days_rounded": 52
+      "days_rounded": 51
     },
     {
       "town": "Southeastern_Dio",
       "nation": "Imperium_Romanum",
-      "bank": 2290.23,
+      "bank": 2176.93,
       "upkeep": 113.3,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "Soviet_Leningrad",
       "nation": "Imperia_Testudia",
-      "bank": 3300.42,
+      "bank": 3581.42,
       "upkeep": 223,
-      "days_rounded": 15
+      "days_rounded": 17
     },
     {
       "town": "Squishton",
       "nation": "West_Coast_Republic",
-      "bank": 10208.34,
+      "bank": 9844.74,
       "upkeep": 363.6,
-      "days_rounded": 29
+      "days_rounded": 28
     },
     {
       "town": "Srilanka",
       "nation": "Asian_Empire",
-      "bank": 2125.16,
+      "bank": 2040.8,
       "upkeep": 84.35,
-      "days_rounded": 26
+      "days_rounded": 25
     },
     {
       "town": "St_Davids",
       "nation": "Eastern_Syndicate",
-      "bank": 36071.79,
-      "upkeep": 61.8,
-      "days_rounded": 584
+      "bank": 36028.53,
+      "upkeep": 43.26,
+      "days_rounded": 833
     },
     {
       "town": "St._Michael",
       "nation": "Asian_Empire",
-      "bank": 4102.36,
+      "bank": 3766.38,
       "upkeep": 335.98,
-      "days_rounded": 13
+      "days_rounded": 12
     },
     {
       "town": "Steelport",
       "nation": "West_Coast_Republic",
-      "bank": 244765.78,
+      "bank": 244402.18,
       "upkeep": 363.6,
-      "days_rounded": 674
+      "days_rounded": 673
     },
     {
       "town": "SteelRealm",
       "nation": "Asian_Empire",
-      "bank": 707.1,
+      "bank": 523.25,
       "upkeep": 183.85,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Stêm",
       "nation": "British_Empire",
-      "bank": 3413,
+      "bank": 3243,
       "upkeep": 170,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "Storm_End",
       "nation": "Eastern_Syndicate",
-      "bank": 7773.33,
-      "upkeep": 297.67,
-      "days_rounded": 27
+      "bank": 7564.96,
+      "upkeep": 208.36,
+      "days_rounded": 37
     },
     {
       "town": "Stormhill",
       "nation": "Asian_Empire",
-      "bank": 4666.76,
+      "bank": 4284.63,
       "upkeep": 382.13,
-      "days_rounded": 13
+      "days_rounded": 12
     },
     {
       "town": "Storms_End",
       "nation": "Imperial_Federation",
-      "bank": 18330.87,
+      "bank": 18214.71,
       "upkeep": 116.15,
-      "days_rounded": 158
+      "days_rounded": 157
     },
     {
       "town": "Strigiformes",
       "nation": "Asian_Empire",
-      "bank": 1836.1,
+      "bank": 1743.81,
       "upkeep": 92.28,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "Subetehoinohoshi",
       "nation": "Imperial_North",
-      "bank": 10404.63,
+      "bank": 10190.39,
       "upkeep": 214.24,
-      "days_rounded": 49
+      "days_rounded": 48
     },
     {
       "town": "Sudbury",
       "nation": "Imperial_North",
-      "bank": 1920.95,
+      "bank": 1633.58,
       "upkeep": 287.37,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "Suez_Canal",
@@ -3512,23 +3540,23 @@
     {
       "town": "Sun_Harvest",
       "nation": "Gran_Colombia",
-      "bank": 8775.78,
+      "bank": 8464.7,
       "upkeep": 311.08,
-      "days_rounded": 29
+      "days_rounded": 28
     },
     {
       "town": "Sunnyvale",
       "nation": "Kingdom_of_Jazeera",
-      "bank": 57997.19,
+      "bank": 57515.19,
       "upkeep": 482,
-      "days_rounded": 121
+      "days_rounded": 120
     },
     {
       "town": "Swannage_Pier",
       "nation": "Republic_Of_Sakha",
-      "bank": 2128.52,
+      "bank": 1856.52,
       "upkeep": 272,
-      "days_rounded": 8
+      "days_rounded": 7
     },
     {
       "town": "Sylvestris",
@@ -3540,37 +3568,37 @@
     {
       "town": "Syndicate_Castle",
       "nation": "Eastern_Syndicate",
-      "bank": 6173.3,
-      "upkeep": 283.25,
-      "days_rounded": 22
+      "bank": 5975.03,
+      "upkeep": 198.27,
+      "days_rounded": 31
     },
     {
       "town": "Syndicatum",
       "nation": "Eastern_Syndicate",
-      "bank": 2028.79,
-      "upkeep": 165.83,
-      "days_rounded": 13
+      "bank": 1912.7,
+      "upkeep": 116.08,
+      "days_rounded": 17
     },
     {
       "town": "Székesfehérvár",
       "nation": "Quintessence_Syndicate",
-      "bank": 4140.24,
+      "bank": 4076.37,
       "upkeep": 63.86,
-      "days_rounded": 65
+      "days_rounded": 64
     },
     {
       "town": "Szur_Bakeneko",
       "nation": "Empire_Of_Columbia",
-      "bank": 58534.84,
+      "bank": 58399.5,
       "upkeep": 135.34,
-      "days_rounded": 433
+      "days_rounded": 432
     },
     {
       "town": "Tahiti",
       "nation": "Kingdom_of_Tahiti",
-      "bank": 104118.89,
+      "bank": 103736.89,
       "upkeep": 382,
-      "days_rounded": 273
+      "days_rounded": 272
     },
     {
       "town": "Tatsumi_Port",
@@ -3582,205 +3610,205 @@
     {
       "town": "Tazrouk",
       "nation": "Imperium_Romanum",
-      "bank": 5603.57,
+      "bank": 5190.54,
       "upkeep": 413.03,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "Tehran",
       "nation": "Asian_Empire",
-      "bank": 4292.29,
+      "bank": 4177.65,
       "upkeep": 114.63,
-      "days_rounded": 38
+      "days_rounded": 37
     },
     {
       "town": "Teksan_Dio",
       "nation": "Thracian_Dominion",
-      "bank": 598.7,
+      "bank": 284.49,
       "upkeep": 314.11,
-      "days_rounded": 2
+      "days_rounded": 1
     },
     {
       "town": "Tel_Aviv",
       "nation": "Mashriqi_Republic",
-      "bank": 28057.21,
+      "bank": 27956.21,
       "upkeep": 101,
-      "days_rounded": 278
+      "days_rounded": 277
     },
     {
       "town": "Telvarian_Bastion",
       "nation": "Imperia_Telvaria",
-      "bank": 1947.46,
+      "bank": 1948.06,
       "upkeep": 343.4,
       "days_rounded": 6
     },
     {
       "town": "Tenkōkyō",
       "nation": "Northern_Republic",
-      "bank": 22528.85,
+      "bank": 22187.94,
       "upkeep": 341,
-      "days_rounded": 67
+      "days_rounded": 66
     },
     {
       "town": "Tetuan",
       "nation": "Empire_Of_Columbia",
-      "bank": 12537.25,
+      "bank": 12400.9,
       "upkeep": 136.35,
-      "days_rounded": 92
+      "days_rounded": 91
     },
     {
       "town": "The_Imperial_Bastion",
       "nation": "Imperial_Federation",
-      "bank": 6700.26,
+      "bank": 19630.57,
       "upkeep": 69.69,
-      "days_rounded": 97
+      "days_rounded": 282
     },
     {
       "town": "The_Spire_Of_Jospan",
       "nation": "Republic_Of_Sakha",
-      "bank": 4712.84,
+      "bank": 4473.84,
       "upkeep": 239,
-      "days_rounded": 20
+      "days_rounded": 19
     },
     {
       "town": "Thexan",
       "nation": "Imperium_Romanum",
-      "bank": 9092.77,
+      "bank": 8856.9,
       "upkeep": 235.87,
-      "days_rounded": 39
+      "days_rounded": 38
     },
     {
       "town": "Tihany",
       "nation": "Alchak_Federation",
-      "bank": 157788.61,
+      "bank": 157415.61,
       "upkeep": 373,
-      "days_rounded": 424
+      "days_rounded": 423
     },
     {
       "town": "Timeos",
       "nation": "Imperium_Romanum",
-      "bank": 14390.43,
+      "bank": 14230.78,
       "upkeep": 159.65,
-      "days_rounded": 91
+      "days_rounded": 90
     },
     {
       "town": "Titan",
       "nation": "Asian_Empire",
-      "bank": 1548.78,
+      "bank": 1328.87,
       "upkeep": 219.9,
-      "days_rounded": 8
+      "days_rounded": 7
     },
     {
       "town": "Togen",
       "nation": "Asian_Empire",
-      "bank": 347.15,
+      "bank": 65.24,
       "upkeep": 281.91,
-      "days_rounded": 2
+      "days_rounded": 0
     },
     {
       "town": "Tokyo",
       "nation": "Asian_Empire",
-      "bank": 2802478.06,
+      "bank": 2802169.47,
       "upkeep": 308.58,
-      "days_rounded": 9082
+      "days_rounded": 9081
     },
     {
       "town": "Topaz",
       "nation": "Asian_Empire",
-      "bank": 26742.69,
+      "bank": 26491.78,
       "upkeep": 250.9,
-      "days_rounded": 107
+      "days_rounded": 106
     },
     {
       "town": "Toronto",
       "nation": "Imperial_North",
-      "bank": 1911.75,
+      "bank": 1448.25,
       "upkeep": 463.5,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Tosa",
       "nation": "Asian_Empire",
-      "bank": 2300.42,
+      "bank": 2172.81,
       "upkeep": 127.61,
-      "days_rounded": 19
+      "days_rounded": 18
     },
     {
       "town": "Town_Pandora",
       "nation": "Imperia_Telvaria",
-      "bank": 329.2,
+      "bank": 288.79,
       "upkeep": 40.4,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Trafalgar_Castle",
       "nation": "Imperial_Federation",
-      "bank": 17072.76,
+      "bank": 17016.19,
       "upkeep": 56.56,
-      "days_rounded": 302
+      "days_rounded": 301
     },
     {
       "town": "Trillium",
       "nation": "Imperial_North",
-      "bank": 8230.78,
+      "bank": 8031.99,
       "upkeep": 198.79,
-      "days_rounded": 42
+      "days_rounded": 41
     },
     {
       "town": "Tripoli",
       "nation": "Imperium_Romanum",
-      "bank": 5531.49,
+      "bank": 5135.97,
       "upkeep": 395.52,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "Triumph",
       "nation": "Eastern_Syndicate",
-      "bank": 4140.17,
-      "upkeep": 298.7,
-      "days_rounded": 14
+      "bank": 3931.08,
+      "upkeep": 209.09,
+      "days_rounded": 19
     },
     {
       "town": "Tróia",
       "nation": "Imperial_North",
-      "bank": 6730.83,
+      "bank": 6438.31,
       "upkeep": 292.52,
-      "days_rounded": 24
+      "days_rounded": 23
     },
     {
       "town": "Tsargrad",
       "nation": "Asian_Empire",
-      "bank": 4696.68,
+      "bank": 4463.08,
       "upkeep": 233.6,
-      "days_rounded": 21
+      "days_rounded": 20
     },
     {
       "town": "Tsarka_Bastion",
       "nation": "Asian_Empire",
-      "bank": 2341.34,
+      "bank": 2130.09,
       "upkeep": 211.25,
-      "days_rounded": 12
+      "days_rounded": 11
     },
     {
       "town": "Tumen",
       "nation": "Eastern_Syndicate",
-      "bank": 30184.38,
-      "upkeep": 378.01,
-      "days_rounded": 80
+      "bank": 29919.77,
+      "upkeep": 264.6,
+      "days_rounded": 114
     },
     {
       "town": "Tunis",
       "nation": "Imperium_Romanum",
-      "bank": 18273.8,
+      "bank": 17534.26,
       "upkeep": 739.54,
-      "days_rounded": 25
+      "days_rounded": 24
     },
     {
       "town": "Turtle_Bastion",
       "nation": "Imperia_Testudia",
-      "bank": 1047.24,
+      "bank": 739.24,
       "upkeep": 308,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Turtle_Defence",
@@ -3792,352 +3820,338 @@
     {
       "town": "Valcosta",
       "nation": "Eastern_Syndicate",
-      "bank": 42482.14,
-      "upkeep": 281.19,
-      "days_rounded": 152
+      "bank": 42285.3,
+      "upkeep": 196.83,
+      "days_rounded": 215
     },
     {
       "town": "Valencia",
       "nation": "Spanish_Empire",
-      "bank": 1258.66,
-      "upkeep": 320.59,
-      "days_rounded": 4
+      "bank": 800.66,
+      "upkeep": 458,
+      "days_rounded": 2
     },
     {
       "town": "Valestia",
       "nation": "Eastern_Syndicate",
-      "bank": 1435.89,
-      "upkeep": 381.1,
-      "days_rounded": 4
+      "bank": 21154.12,
+      "upkeep": 266.77,
+      "days_rounded": 80
     },
     {
       "town": "Valhalla",
       "nation": "Imperium_Romanum",
-      "bank": 57582.77,
+      "bank": 57232.57,
       "upkeep": 350.2,
-      "days_rounded": 165
+      "days_rounded": 164
     },
     {
       "town": "Valiant",
       "nation": "Eastern_Syndicate",
-      "bank": 2774.77,
-      "upkeep": 312.09,
-      "days_rounded": 9
+      "bank": 2556.3,
+      "upkeep": 218.46,
+      "days_rounded": 12
     },
     {
       "town": "Valkarie",
       "nation": "Imperia_Telvaria",
-      "bank": 20918.49,
+      "bank": 20685.18,
       "upkeep": 233.31,
-      "days_rounded": 90
+      "days_rounded": 89
     },
     {
       "town": "Vancouver",
       "nation": "West_Coast_Republic",
-      "bank": 30511.83,
+      "bank": 29843.21,
       "upkeep": 668.62,
-      "days_rounded": 46
+      "days_rounded": 45
     },
     {
       "town": "Vancouver_Pier",
       "nation": "West_Coast_Republic",
-      "bank": 9905.28,
+      "bank": 9867.91,
       "upkeep": 37.37,
-      "days_rounded": 266
+      "days_rounded": 265
     },
     {
       "town": "Vanderia",
       "nation": "Eastern_Syndicate",
-      "bank": 1629.56,
-      "upkeep": 547.96,
-      "days_rounded": 3
-    },
-    {
-      "town": "Vanguardmarinehafen",
-      "nation": "Asian_Empire",
-      "bank": 520.46,
-      "upkeep": 194.67,
-      "days_rounded": 3
+      "bank": 1245.99,
+      "upkeep": 383.57,
+      "days_rounded": 4
     },
     {
       "town": "Vanthex",
       "nation": "Void_Empire",
-      "bank": 2580,
+      "bank": 2390,
       "upkeep": 190,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "Varas",
       "nation": "Landinian_Federation",
-      "bank": 13650.54,
+      "bank": 13278.54,
       "upkeep": 372,
-      "days_rounded": 37
+      "days_rounded": 36
     },
     {
       "town": "VaultTech",
       "nation": "The_Protocol_State",
-      "bank": 25050.32,
+      "bank": 24896.32,
       "upkeep": 154,
-      "days_rounded": 163
+      "days_rounded": 162
     },
     {
       "town": "Vayrin",
       "nation": "Imperia_Telvaria",
-      "bank": 20273.26,
+      "bank": 19939.96,
       "upkeep": 333.3,
-      "days_rounded": 61
+      "days_rounded": 60
     },
     {
       "town": "Vayutara_Monastery",
       "nation": "West_Coast_Republic",
-      "bank": 266432.81,
+      "bank": 266315.65,
       "upkeep": 117.16,
-      "days_rounded": 2275
+      "days_rounded": 2274
     },
     {
       "town": "Veles_Szur",
       "nation": "Empire_Of_Columbia",
-      "bank": 3240.58,
+      "bank": 3049.69,
       "upkeep": 190.89,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Veloria",
       "nation": "Eastern_Syndicate",
-      "bank": 567.36,
-      "upkeep": 69.01,
-      "days_rounded": 9
+      "bank": 519.06,
+      "upkeep": 48.3,
+      "days_rounded": 11
     },
     {
       "town": "Vendetta",
       "nation": "Eastern_Syndicate",
-      "bank": 990.53,
-      "upkeep": 153.47,
-      "days_rounded": 7
+      "bank": 1680.1,
+      "upkeep": 107.42,
+      "days_rounded": 16
     },
     {
       "town": "Venezgrad",
       "nation": "Gran_Colombia",
-      "bank": 1785.24,
+      "bank": 1675.15,
       "upkeep": 110.09,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Venezuela",
       "nation": "Gran_Colombia",
-      "bank": 291165.36,
+      "bank": 290519.97,
       "upkeep": 645.39,
-      "days_rounded": 452
+      "days_rounded": 451
     },
     {
       "town": "Ventora",
       "nation": "Imperium_Romanum",
-      "bank": 273036.03,
+      "bank": 331773.17,
       "upkeep": 822.97,
-      "days_rounded": 332
+      "days_rounded": 404
     },
     {
       "town": "Vero",
       "nation": "Imperium_Romanum",
-      "bank": 5645.27,
+      "bank": 4947.96,
       "upkeep": 697.31,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Vestfold",
       "nation": "Imperium_Romanum",
-      "bank": 877.55,
+      "bank": 603.57,
       "upkeep": 273.98,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Victoria",
       "nation": "Imperia_Victoria",
-      "bank": 2801061.54,
+      "bank": 2800330.55,
       "upkeep": 735,
-      "days_rounded": 3811
+      "days_rounded": 3810
     },
     {
       "town": "Vik",
       "nation": "Imperial_North",
-      "bank": 2199.28,
+      "bank": 2030.36,
       "upkeep": 168.92,
-      "days_rounded": 14
+      "days_rounded": 13
     },
     {
       "town": "Viltrum",
       "nation": "Thracian_Dominion",
-      "bank": 7653.73,
+      "bank": 7400.12,
       "upkeep": 253.51,
-      "days_rounded": 31
+      "days_rounded": 30
     },
     {
       "town": "Vinland",
       "nation": "Asian_Empire",
-      "bank": 28767.1,
+      "bank": 28655.35,
       "upkeep": 111.75,
-      "days_rounded": 258
+      "days_rounded": 257
     },
     {
       "town": "Volgograd",
       "nation": "Thracian_Dominion",
-      "bank": 2819.81,
+      "bank": 2501.56,
       "upkeep": 318.15,
-      "days_rounded": 9
+      "days_rounded": 8
     },
     {
       "town": "Wales",
       "nation": "British_Empire",
-      "bank": 448.44,
+      "bank": 800.44,
       "upkeep": 348,
-      "days_rounded": 2
+      "days_rounded": 3
     },
     {
       "town": "Warkograd",
       "nation": "Eastern_Syndicate",
-      "bank": 11586.52,
-      "upkeep": 198.79,
-      "days_rounded": 59
+      "bank": 11447.37,
+      "upkeep": 139.15,
+      "days_rounded": 83
     },
     {
       "town": "WCL",
       "nation": "West_Coast_Republic",
-      "bank": 262.74,
+      "bank": -18.04,
       "upkeep": 280.78,
-      "days_rounded": 1
+      "days_rounded": 0
     },
     {
       "town": "Wellington",
       "nation": "Oceanic_Empire",
-      "bank": 504.42,
+      "bank": 412.42,
       "upkeep": 92,
-      "days_rounded": 6
+      "days_rounded": 5
     },
     {
       "town": "Western_Dio",
       "nation": "Imperium_Romanum",
-      "bank": 43943.06,
+      "bank": 43642.3,
       "upkeep": 300.76,
-      "days_rounded": 147
+      "days_rounded": 146
     },
     {
       "town": "WestVirginiaSequel",
       "nation": null,
-      "bank": 322.58,
+      "bank": 282.23,
       "upkeep": 42,
-      "days_rounded": 8
+      "days_rounded": 7
     },
     {
       "town": "Wexford",
-      "nation": null,
-      "bank": 1675,
+      "nation": "Kingdom_of_Jazeera",
+      "bank": 1630,
       "upkeep": 45,
-      "days_rounded": 38
+      "days_rounded": 37
     },
     {
       "town": "White_Forest",
       "nation": "Imperial_North",
-      "bank": 1262.83,
+      "bank": 906.45,
       "upkeep": 356.38,
-      "days_rounded": 4
+      "days_rounded": 3
     },
     {
       "town": "Wieselburg",
       "nation": "Alchak_Federation",
-      "bank": 2388.96,
+      "bank": 2299.96,
       "upkeep": 89,
-      "days_rounded": 27
-    },
-    {
-      "town": "Wiessburg",
-      "nation": null,
-      "bank": -74.64,
-      "upkeep": 20,
-      "days_rounded": -4
+      "days_rounded": 26
     },
     {
       "town": "Winterfell",
       "nation": "British_Empire",
-      "bank": 6362.04,
+      "bank": 6235.04,
       "upkeep": 127,
-      "days_rounded": 51
+      "days_rounded": 50
     },
     {
       "town": "Wolf_Port",
       "nation": "Imperial_North",
-      "bank": 2237.93,
+      "bank": 1464.4,
       "upkeep": 773.53,
-      "days_rounded": 3
+      "days_rounded": 2
     },
     {
       "town": "Wolframgrad",
       "nation": "Imperium_Romanum",
-      "bank": 1638.96,
+      "bank": 1306.27,
       "upkeep": 332.69,
-      "days_rounded": 5
+      "days_rounded": 4
     },
     {
       "town": "Wuhan",
       "nation": "Republic_Of_Sakha",
-      "bank": 201639.2,
+      "bank": 201378.72,
       "upkeep": 301,
       "days_rounded": 670
     },
     {
       "town": "Xyz",
       "nation": "Quintessence_Syndicate",
-      "bank": 20878.89,
+      "bank": 20353.59,
       "upkeep": 525.3,
-      "days_rounded": 40
+      "days_rounded": 39
     },
     {
       "town": "Yamato",
       "nation": "Asian_Empire",
-      "bank": 4644.22,
+      "bank": 3974.75,
       "upkeep": 709.46,
-      "days_rounded": 7
+      "days_rounded": 6
     },
     {
       "town": "Yamdena",
       "nation": "Landinian_Federation",
-      "bank": 11745.11,
+      "bank": 10223.11,
       "upkeep": 1522,
-      "days_rounded": 8
+      "days_rounded": 7
     },
     {
       "town": "Yingkou",
       "nation": "Asian_Empire",
-      "bank": 4206.71,
+      "bank": 3780.59,
       "upkeep": 426.11,
-      "days_rounded": 10
+      "days_rounded": 9
     },
     {
       "town": "Yorkshire",
       "nation": "British_Empire",
-      "bank": 67659.28,
+      "bank": 67185.34,
       "upkeep": 519,
-      "days_rounded": 131
+      "days_rounded": 130
     },
     {
       "town": "Zindar",
       "nation": "Imperial_North",
-      "bank": 3568.95,
+      "bank": 3358.83,
       "upkeep": 210.12,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Zorath",
       "nation": "Void_Empire",
-      "bank": 2949,
+      "bank": 2768,
       "upkeep": 181,
-      "days_rounded": 17
+      "days_rounded": 16
     },
     {
       "town": "Zuldun",
       "nation": "Landinian_Federation",
-      "bank": 33952.32,
+      "bank": 33596.32,
       "upkeep": 356,
-      "days_rounded": 96
+      "days_rounded": 95
     }
   ]
 }
